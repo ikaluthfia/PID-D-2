@@ -103,6 +103,87 @@ def rounded_count(total: int, percentage: float) -> int:
     return int(total * percentage / 100 + 0.5)
 
 
+def fuel_drop_settings(config: dict[str, Any]) -> dict[str, float]:
+    """Membaca jumlah dan durasi sisipan fuel drop dari konfigurasi."""
+    settings = {
+        "sample_events_per_3h": 1.0,
+        "min_drop_pct": 12.0,
+        "max_drop_pct": 25.0,
+        "duration_min": 5.0,
+        "realtime_interval_min": 12.0,
+    }
+    configured = config.get("fuel_drop", {})
+    if not isinstance(configured, dict):
+        raise ValueError("fuel_drop harus berupa mapping YAML.")
+    settings.update(configured)
+    for key in settings:
+        try:
+            settings[key] = float(settings[key])
+        except (TypeError, ValueError) as error:
+            raise ValueError(f"Nilai fuel_drop {key} harus berupa angka.") from error
+        if not math.isfinite(settings[key]):
+            raise ValueError(f"Nilai fuel_drop {key} harus berupa angka terbatas.")
+    if (
+        settings["sample_events_per_3h"] < 0
+        or not settings["sample_events_per_3h"].is_integer()
+    ):
+        raise ValueError("sample_events_per_3h harus bilangan bulat non-negatif.")
+    if not 0 < settings["min_drop_pct"] <= settings["max_drop_pct"] < 100:
+        raise ValueError("Rentang persen fuel drop harus berada di atas 0 dan di bawah 100.")
+    if settings["duration_min"] <= 0 or settings["realtime_interval_min"] <= 0:
+        raise ValueError("Durasi dan interval fuel drop harus lebih besar dari 0.")
+    return settings
+
+
+def start_fuel_drop(
+    truck: dict[str, Any],
+    start_time: datetime,
+    rng: random.Random,
+    min_drop_pct: float = 12.0,
+    max_drop_pct: float = 25.0,
+    duration_seconds: int = 300,
+) -> dict[str, Any]:
+    """Membuat keadaan fuel drop dengan nilai yang dapat diulang oleh seed."""
+    if not 0 < min_drop_pct <= max_drop_pct < 100:
+        raise ValueError("Persentase fuel drop harus berada di atas 0 dan di bawah 100.")
+    if duration_seconds <= 0:
+        raise ValueError("Durasi fuel drop harus lebih besar dari 0.")
+    return {
+        "device_id": truck["device_id"],
+        "start_time": start_time,
+        "start_fuel_l": float(truck["fuel_l"]),
+        "drop_pct": rng.uniform(min_drop_pct, max_drop_pct),
+        "duration_seconds": duration_seconds,
+    }
+
+
+def fuel_drop_fuel_at(state: dict[str, Any], timestamp: datetime) -> float:
+    """Menghitung BBM pada waktu tertentu selama penurunan fuel drop."""
+    elapsed = max(0.0, (timestamp - state["start_time"]).total_seconds())
+    progress = min(elapsed / state["duration_seconds"], 1.0)
+    return state["start_fuel_l"] * (
+        1 - (state["drop_pct"] / 100) * progress
+    )
+
+
+def fuel_drop_is_complete(state: dict[str, Any], timestamp: datetime) -> bool:
+    """Memeriksa apakah durasi fuel drop sudah selesai."""
+    return (timestamp - state["start_time"]).total_seconds() >= state["duration_seconds"]
+
+
+def fuel_drop_truth(state: dict[str, Any], end_time: datetime) -> dict[str, Any]:
+    """Membentuk catatan truth untuk satu event fuel drop."""
+    return {
+        "device_id": state["device_id"],
+        "seq": state.get("end_seq", state.get("start_seq")),
+        "timestamp": timestamp_text(end_time),
+        "event_type": "FUEL_DROP",
+        "start_time": timestamp_text(state["start_time"]),
+        "end_time": timestamp_text(end_time),
+        "persen_turun": round(state["drop_pct"], 2),
+    }
+
+
 def choose_dirty_type(
     rng: random.Random, percentages: dict[str, float]
 ) -> str | None:
@@ -166,23 +247,77 @@ def make_trucks(routes: list[dict[str, Any]], rng: random.Random) -> list[dict[s
 
 
 def choose_event_targets(
-    total: int, rng: random.Random, include_fuel_drop: bool
-) -> tuple[dict[int, str], dict[int, tuple[int, float]]]:
+    total: int,
+    rng: random.Random,
+    include_fuel_drop: bool,
+    step_seconds: int = 10,
+    start_time: datetime | None = None,
+    fuel_drop_events: int = 3,
+    min_drop_pct: float = 12.0,
+    max_drop_pct: float = 25.0,
+    duration_seconds: int = 300,
+) -> tuple[dict[int, str], dict[int, dict[str, Any]]]:
     """Memilih indeks pesan untuk event lalu menetapkan rentang FUEL_DROP."""
     event_targets: dict[int, str] = {}
-    fuel_windows: dict[int, tuple[int, float]] = {}
+    fuel_windows: dict[int, dict[str, Any]] = {}
     reserved: set[int] = set()
     if include_fuel_drop:
+        if step_seconds <= 0 or duration_seconds <= 0 or fuel_drop_events < 0:
+            raise ValueError(
+                "Interval dan durasi harus positif, serta jumlah event tidak negatif."
+            )
         steps = total // TRUCK_COUNT
-        starts = rng.sample(range(max(1, steps - 31)), 3)
-        for event_number, start_step in enumerate(starts):
-            truck_index = (event_number * 7 + 2) % TRUCK_COUNT
+        duration_steps, remainder = divmod(duration_seconds, step_seconds)
+        if remainder:
+            raise ValueError("Durasi fuel drop harus kelipatan interval pesan.")
+        if fuel_drop_events > max(0, steps - duration_steps):
+            raise ValueError("Jumlah fuel drop melebihi slot waktu yang tersedia.")
+        if start_time is None:
+            start_time = datetime(2026, 12, 2, 21, tzinfo=timezone.utc)
+
+        if fuel_drop_events == 0:
+            return event_targets, fuel_windows
+
+        chosen_starts: list[tuple[int, int]] = []
+        candidates = [
+            (start_step, truck_index)
+            for start_step in range(max(1, steps - duration_steps))
+            for truck_index in range(TRUCK_COUNT)
+        ]
+        rng.shuffle(candidates)
+        for start_step, truck_index in candidates:
+            end_step = start_step + duration_steps
+            overlaps = any(
+                selected_truck == truck_index
+                and not (
+                    end_step < selected_start
+                    or start_step > selected_start + duration_steps
+                )
+                for selected_start, selected_truck in chosen_starts
+            )
+            if overlaps:
+                continue
+            chosen_starts.append((start_step, truck_index))
+            if len(chosen_starts) == fuel_drop_events:
+                break
+        if len(chosen_starts) != fuel_drop_events:
+            raise ValueError("Tidak cukup slot untuk menyisipkan fuel drop.")
+
+        for start_step, truck_index in chosen_starts:
             start_index = start_step * TRUCK_COUNT + truck_index
-            event_index = (start_step + 30) * TRUCK_COUNT + truck_index
-            event_targets[event_index] = "FUEL_DROP"
-            for offset in range(31):
-                index = (start_step + offset) * TRUCK_COUNT + truck_index
-                fuel_windows[index] = (offset, 0.12)
+            event_start = start_time + timedelta(seconds=start_step * step_seconds)
+            state = {
+                "device_id": f"TRK-{truck_index + 1:03d}",
+                "start_time": event_start,
+                "start_fuel_l": None,
+                "drop_pct": rng.uniform(min_drop_pct, max_drop_pct),
+                "duration_seconds": duration_seconds,
+            }
+            end_index = (start_step + duration_steps) * TRUCK_COUNT + truck_index
+            event_targets[end_index] = "FUEL_DROP"
+            for offset in range(duration_steps + 1):
+                index = start_index + offset * TRUCK_COUNT
+                fuel_windows[index] = state
                 reserved.add(index)
 
     if not include_fuel_drop:
@@ -234,19 +369,16 @@ def create_message(
     timestamp: datetime,
     step_seconds: int,
     rng: random.Random,
-    fuel_window: tuple[int, float] | None,
-    fuel_window_start: dict[str, float],
+    fuel_drop: dict[str, Any] | None,
 ) -> dict[str, Any]:
     """Membuat satu pesan telematika dan memperbarui keadaan truk."""
-    if fuel_window is not None:
-        offset, drop_fraction = fuel_window
-        if offset == 0:
-            fuel_window_start[truck["device_id"]] = truck["fuel_l"]
-        start_fuel = fuel_window_start[truck["device_id"]]
+    if fuel_drop is not None:
+        if fuel_drop["start_fuel_l"] is None:
+            fuel_drop["start_fuel_l"] = float(truck["fuel_l"])
         speed = 0.5
         status = "STOPPED"
         accel = rng.uniform(-0.2, 0.2)
-        truck["fuel_l"] = start_fuel * (1 - drop_fraction * offset / 30)
+        truck["fuel_l"] = fuel_drop_fuel_at(fuel_drop, timestamp)
     else:
         status_roll = rng.random()
         if status_roll < 0.04:
@@ -269,12 +401,13 @@ def create_message(
             truck["fuel_l"] = max(0.0, truck["fuel_l"] - distance * 0.3)
 
     lat, lon = truck["route_path"].position(truck["distance_km"])
+    fuel_l = round(truck["fuel_l"], 2)
     data = {
         "lat": round(lat, 6),
         "lon": round(lon, 6),
         "speed_kmh": round(speed, 2),
-        "fuel_l": round(truck["fuel_l"], 2),
-        "fuel_pct": round(truck["fuel_l"] / truck["tank_capacity_l"] * 100, 2),
+        "fuel_l": fuel_l,
+        "fuel_pct": round(fuel_l / truck["tank_capacity_l"] * 100, 2),
         "engine_temp_c": round(rng.uniform(80.0, 100.0), 1),
         "rpm": int(round(750 + speed * 24)) if status == "DRIVING" else 750,
         "accel_ms2": round(accel, 2),
@@ -324,7 +457,18 @@ def generate_dataset(
     steps = int((end - start).total_seconds() // step_seconds)
     total = steps * TRUCK_COUNT
     trucks = make_trucks(routes, rng)
-    event_targets, fuel_windows = choose_event_targets(total, rng, include_fuel_drop)
+    fuel_settings = fuel_drop_settings(config)
+    event_targets, fuel_windows = choose_event_targets(
+        total,
+        rng,
+        include_fuel_drop,
+        step_seconds=step_seconds,
+        start_time=start,
+        fuel_drop_events=int(fuel_settings["sample_events_per_3h"]),
+        min_drop_pct=fuel_settings["min_drop_pct"],
+        max_drop_pct=fuel_settings["max_drop_pct"],
+        duration_seconds=int(fuel_settings["duration_min"] * 60),
+    )
     dirty_targets = choose_dirty_targets(
         total,
         config["dirty_percentages"],
@@ -332,7 +476,6 @@ def generate_dataset(
         set(event_targets) | set(fuel_windows),
     )
     sequence = [0] * TRUCK_COUNT
-    fuel_window_start: dict[str, float] = {}
     late_queue: list[tuple[datetime, int, dict[str, Any]]] = []
     dirty_counts = {dirty_type: 0 for dirty_type in DIRTY_TYPES}
     event_counts = {event_type: 0 for event_type in (*EVENT_TYPES, "FUEL_DROP")}
@@ -358,23 +501,29 @@ def generate_dataset(
                     step_seconds,
                     rng,
                     fuel_windows.get(index),
-                    fuel_window_start,
                 )
                 event_type = event_targets.get(index)
                 if event_type and event_type != "FUEL_DROP":
                     inject_event(message, event_type)
                 if event_type:
                     event_counts[event_type] += 1
-                    write_jsonl(
-                        events_file,
-                        {
+                    if event_type == "FUEL_DROP":
+                        fuel_windows[index]["end_seq"] = message["seq"]
+                        event_truth = fuel_drop_truth(fuel_windows[index], timestamp)
+                        event_truth.update(
+                            {
+                                "detail": message["data"].copy(),
+                            }
+                        )
+                    else:
+                        event_truth = {
                             "device_id": message["device_id"],
                             "seq": message["seq"],
                             "timestamp": message["timestamp"],
                             "event_type": event_type,
                             "detail": message["data"].copy(),
-                        },
-                    )
+                        }
+                    write_jsonl(events_file, event_truth)
 
                 dirty_type = dirty_targets.get(index)
                 if dirty_type in ("GPS_JUMP", "NULL_COORD"):

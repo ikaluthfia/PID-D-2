@@ -1,7 +1,8 @@
 """Tes kecil untuk fungsi generator data contoh."""
 
 import random
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from typing import Any
 
 from generate_sample import (
     RoutePath,
@@ -10,11 +11,14 @@ from generate_sample import (
     choose_dirty_targets,
     choose_event_targets,
     create_message,
+    fuel_drop_is_complete,
+    fuel_drop_truth,
     haversine_km,
     inject_event,
     load_routes,
     make_trucks,
     rounded_count,
+    start_fuel_drop,
     timestamp_text,
 )
 
@@ -72,7 +76,6 @@ def test_realtime_message_and_dirty_choice_are_seeded() -> None:
         1,
         rng,
         None,
-        {},
     )
     percentages = {
         "GPS_JUMP": 0.5,
@@ -90,6 +93,57 @@ def test_realtime_message_and_dirty_choice_are_seeded() -> None:
     assert message["data"]["status"] in {"DRIVING", "STOPPED", "REFUEL"}
     assert selections == repeated
     assert 0 < sum(selection is not None for selection in selections) < 1000
+
+
+def test_fuel_drop_is_seeded_stopped_and_consistent() -> None:
+    """Fuel drop berulang dengan seed dan menjaga status serta persentase BBM."""
+    start = datetime(2026, 12, 2, 21, tzinfo=timezone.utc)
+
+    def run_event() -> tuple[list[dict[str, Any]], dict[str, Any], int]:
+        rng = random.Random(51)
+        truck = make_trucks(load_routes(), rng)[0]
+        state = start_fuel_drop(truck, start, rng, 12, 25, 300)
+        messages = [
+            create_message(
+                truck,
+                seq,
+                start + timedelta(seconds=(seq - 1) * 10),
+                10,
+                rng,
+                state,
+            )
+            for seq in range(1, 32)
+        ]
+        state["end_seq"] = 31
+        return (
+            messages,
+            fuel_drop_truth(state, start + timedelta(minutes=5)),
+            truck["tank_capacity_l"],
+        )
+
+    first_messages, first_truth, tank_capacity = run_event()
+    second_messages, second_truth, _ = run_event()
+    fuel_levels = [message["data"]["fuel_l"] for message in first_messages]
+
+    assert first_messages == second_messages
+    assert first_truth == second_truth
+    assert all(message["data"]["status"] == "STOPPED" for message in first_messages)
+    assert all(
+        message["data"]["speed_kmh"] < 2 for message in first_messages
+    )
+    assert fuel_levels[-1] < fuel_levels[0] * 0.9
+    assert all(
+        message["data"]["fuel_pct"]
+        == round(message["data"]["fuel_l"] / tank_capacity * 100, 2)
+        for message in first_messages
+    )
+    assert first_truth["event_type"] == "FUEL_DROP"
+    assert first_truth["seq"] == 31
+    assert 12 <= first_truth["persen_turun"] <= 25
+    assert fuel_drop_is_complete(
+        {"start_time": start, "duration_seconds": 300},
+        start + timedelta(minutes=5),
+    )
 
 
 def test_dirty_message_transformation_does_not_change_source() -> None:

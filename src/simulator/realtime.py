@@ -5,6 +5,7 @@ from __future__ import annotations
 import heapq
 import json
 import logging
+import math
 import os
 import random
 import signal
@@ -12,7 +13,7 @@ import threading
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Mapping, Any
+from typing import Any, Mapping
 
 from src.simulator.generate_sample import (
     DEFAULT_DIRTY_PERCENTAGES,
@@ -20,9 +21,13 @@ from src.simulator.generate_sample import (
     apply_dirty_type,
     choose_dirty_type,
     create_message,
+    fuel_drop_is_complete,
+    fuel_drop_settings,
+    fuel_drop_truth,
     load_config,
     load_routes,
     make_trucks,
+    start_fuel_drop,
 )
 
 
@@ -52,6 +57,41 @@ def encode_message(message: dict[str, Any]) -> bytes:
     return json.dumps(message, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
 
 
+def realtime_fuel_drop_settings(
+    environ: Mapping[str, str], config: dict[str, Any]
+) -> dict[str, float]:
+    """Membaca persentase dan frekuensi fuel drop real-time."""
+    settings = fuel_drop_settings(config)
+    try:
+        min_drop_pct = float(
+            environ.get("FUEL_DROP_MIN_PCT", settings["min_drop_pct"])
+        )
+        max_drop_pct = float(
+            environ.get("FUEL_DROP_MAX_PCT", settings["max_drop_pct"])
+        )
+        interval_min = float(
+            environ.get(
+                "FUEL_DROP_INTERVAL_MIN", settings["realtime_interval_min"]
+            )
+        )
+    except ValueError as error:
+        raise ValueError("Nilai lingkungan FUEL_DROP harus berupa angka.") from error
+    if (
+        not math.isfinite(min_drop_pct)
+        or not math.isfinite(max_drop_pct)
+        or not 0 < min_drop_pct <= max_drop_pct < 100
+    ):
+        raise ValueError("Persentase fuel drop harus berada di atas 0 dan di bawah 100.")
+    if not math.isfinite(interval_min) or interval_min <= 0:
+        raise ValueError("FUEL_DROP_INTERVAL_MIN harus lebih besar dari 0.")
+    return {
+        "min_drop_pct": min_drop_pct,
+        "max_drop_pct": max_drop_pct,
+        "duration_min": settings["duration_min"],
+        "interval_min": interval_min,
+    }
+
+
 def main() -> None:
     """Mengirim pesan semua truk satu kali per detik."""
     import paho.mqtt.client as mqtt
@@ -64,10 +104,15 @@ def main() -> None:
     routes = load_routes()
     rng = random.Random(int(os.environ.get("SIMULATOR_SEED", config.get("seed", 42))))
     percentages = dirty_percentages_from_env(os.environ)
+    fuel_settings = realtime_fuel_drop_settings(os.environ, config)
     trucks = make_trucks(routes, rng)
     sequences = [0] * len(trucks)
     step_seconds = 1
-    fuel_window_start: dict[str, float] = {}
+    active_fuel_drops: dict[str, dict[str, Any]] = {}
+    next_fuel_drop_due = time.monotonic() + rng.uniform(
+        fuel_settings["interval_min"] * 0.85,
+        fuel_settings["interval_min"] * 1.25,
+    ) * 60
     pending_late: list[tuple[float, int, str, bytes]] = []
     late_order = 0
     stop_event = threading.Event()
@@ -126,7 +171,12 @@ def main() -> None:
             stop_event.wait(0.25)
 
     try:
-        with truth_path.open("a", encoding="utf-8", buffering=1) as truth_file:
+        with (
+            truth_path.open("a", encoding="utf-8", buffering=1) as truth_file,
+            Path("/data/events_truth.jsonl").open(
+                "a", encoding="utf-8", buffering=1
+            ) as events_truth_file,
+        ):
             next_tick = time.monotonic()
             while not stop_event.is_set():
                 if not client.is_connected():
@@ -137,16 +187,45 @@ def main() -> None:
                     if stop_event.is_set():
                         break
                     sequences[truck_index] += 1
+                    fuel_drop = active_fuel_drops.get(truck["device_id"])
                     message = create_message(
                         truck,
                         sequences[truck_index],
                         timestamp,
                         step_seconds,
                         rng,
-                        None,
-                        fuel_window_start,
+                        fuel_drop,
                     )
-                    dirty_type = choose_dirty_type(rng, percentages)
+                    if (
+                        fuel_drop is None
+                        and not active_fuel_drops
+                        and time.monotonic() >= next_fuel_drop_due
+                        and message["data"]["status"] == "STOPPED"
+                    ):
+                        fuel_drop = start_fuel_drop(
+                            truck,
+                            timestamp,
+                            rng,
+                            fuel_settings["min_drop_pct"],
+                            fuel_settings["max_drop_pct"],
+                            int(fuel_settings["duration_min"] * 60),
+                        )
+                        fuel_drop["start_seq"] = message["seq"]
+                        active_fuel_drops[truck["device_id"]] = fuel_drop
+                        message = create_message(
+                            truck,
+                            sequences[truck_index],
+                            timestamp,
+                            step_seconds,
+                            rng,
+                            fuel_drop,
+                        )
+
+                    dirty_type = (
+                        None
+                        if fuel_drop is not None
+                        else choose_dirty_type(rng, percentages)
+                    )
                     if dirty_type is not None:
                         message = apply_dirty_type(message, dirty_type)
                         truth_file.write(
@@ -172,6 +251,22 @@ def main() -> None:
                     publish(topic, payload)
                     if dirty_type == "DUPLICATE":
                         publish(topic, payload)
+                    if fuel_drop is not None and fuel_drop_is_complete(
+                        fuel_drop, timestamp
+                    ):
+                        fuel_drop["end_seq"] = message["seq"]
+                        events_truth_file.write(
+                            json.dumps(
+                                fuel_drop_truth(fuel_drop, timestamp),
+                                separators=(",", ":"),
+                            )
+                            + "\n"
+                        )
+                        active_fuel_drops.pop(truck["device_id"])
+                        interval_min = fuel_settings["interval_min"]
+                        next_fuel_drop_due = time.monotonic() + rng.uniform(
+                            interval_min * 0.85, interval_min * 1.25
+                        ) * 60
 
                 now = time.monotonic()
                 while pending_late and pending_late[0][0] <= now:

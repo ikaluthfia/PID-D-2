@@ -1,648 +1,648 @@
-{"device_id":"TRK-003","seq":6,"timestamp":"2026-12-02T21:00:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-001","seq":12,"timestamp":"2026-12-02T21:01:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-014","seq":12,"timestamp":"2026-12-02T21:01:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-001","seq":13,"timestamp":"2026-12-02T21:02:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 45 detik"}
-{"device_id":"TRK-014","seq":13,"timestamp":"2026-12-02T21:02:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 61 detik"}
-{"device_id":"TRK-016","seq":15,"timestamp":"2026-12-02T21:02:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-001","seq":16,"timestamp":"2026-12-02T21:02:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 20 detik"}
-{"device_id":"TRK-010","seq":17,"timestamp":"2026-12-02T21:02:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-018","seq":17,"timestamp":"2026-12-02T21:02:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 78 detik"}
-{"device_id":"TRK-004","seq":18,"timestamp":"2026-12-02T21:02:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-020","seq":18,"timestamp":"2026-12-02T21:02:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-005","seq":19,"timestamp":"2026-12-02T21:03:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-019","seq":19,"timestamp":"2026-12-02T21:03:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-019","seq":22,"timestamp":"2026-12-02T21:03:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 41 detik"}
-{"device_id":"TRK-003","seq":25,"timestamp":"2026-12-02T21:04:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-003","seq":26,"timestamp":"2026-12-02T21:04:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-015","seq":28,"timestamp":"2026-12-02T21:04:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-018","seq":28,"timestamp":"2026-12-02T21:04:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 26 detik"}
-{"device_id":"TRK-019","seq":29,"timestamp":"2026-12-02T21:04:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-009","seq":33,"timestamp":"2026-12-02T21:05:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 63 detik"}
-{"device_id":"TRK-014","seq":33,"timestamp":"2026-12-02T21:05:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-018","seq":33,"timestamp":"2026-12-02T21:05:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-020","seq":34,"timestamp":"2026-12-02T21:05:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-018","seq":37,"timestamp":"2026-12-02T21:06:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":38,"timestamp":"2026-12-02T21:06:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-020","seq":38,"timestamp":"2026-12-02T21:06:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-019","seq":40,"timestamp":"2026-12-02T21:06:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-019","seq":41,"timestamp":"2026-12-02T21:06:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-008","seq":43,"timestamp":"2026-12-02T21:07:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-012","seq":44,"timestamp":"2026-12-02T21:07:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 87 detik"}
-{"device_id":"TRK-013","seq":44,"timestamp":"2026-12-02T21:07:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-012","seq":46,"timestamp":"2026-12-02T21:07:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-002","seq":48,"timestamp":"2026-12-02T21:07:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 77 detik"}
-{"device_id":"TRK-009","seq":48,"timestamp":"2026-12-02T21:07:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-009","seq":49,"timestamp":"2026-12-02T21:08:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 63 detik"}
-{"device_id":"TRK-001","seq":52,"timestamp":"2026-12-02T21:08:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 9 detik"}
-{"device_id":"TRK-010","seq":54,"timestamp":"2026-12-02T21:08:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-015","seq":54,"timestamp":"2026-12-02T21:08:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-001","seq":55,"timestamp":"2026-12-02T21:09:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 89 detik"}
-{"device_id":"TRK-015","seq":56,"timestamp":"2026-12-02T21:09:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-006","seq":59,"timestamp":"2026-12-02T21:09:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-016","seq":63,"timestamp":"2026-12-02T21:10:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-005","seq":64,"timestamp":"2026-12-02T21:10:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-017","seq":65,"timestamp":"2026-12-02T21:10:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 28 detik"}
-{"device_id":"TRK-019","seq":65,"timestamp":"2026-12-02T21:10:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":69,"timestamp":"2026-12-02T21:11:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 41 detik"}
-{"device_id":"TRK-006","seq":71,"timestamp":"2026-12-02T21:11:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-017","seq":71,"timestamp":"2026-12-02T21:11:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-011","seq":73,"timestamp":"2026-12-02T21:12:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-017","seq":73,"timestamp":"2026-12-02T21:12:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-016","seq":77,"timestamp":"2026-12-02T21:12:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 40 detik"}
-{"device_id":"TRK-006","seq":78,"timestamp":"2026-12-02T21:12:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 50 detik"}
-{"device_id":"TRK-013","seq":79,"timestamp":"2026-12-02T21:13:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 66 detik"}
-{"device_id":"TRK-003","seq":81,"timestamp":"2026-12-02T21:13:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-010","seq":85,"timestamp":"2026-12-02T21:14:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-015","seq":85,"timestamp":"2026-12-02T21:14:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-019","seq":86,"timestamp":"2026-12-02T21:14:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-016","seq":91,"timestamp":"2026-12-02T21:15:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 29 detik"}
-{"device_id":"TRK-003","seq":98,"timestamp":"2026-12-02T21:16:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 31 detik"}
-{"device_id":"TRK-005","seq":98,"timestamp":"2026-12-02T21:16:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":98,"timestamp":"2026-12-02T21:16:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 35 detik"}
-{"device_id":"TRK-010","seq":98,"timestamp":"2026-12-02T21:16:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":100,"timestamp":"2026-12-02T21:16:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-009","seq":101,"timestamp":"2026-12-02T21:16:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-007","seq":102,"timestamp":"2026-12-02T21:16:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-012","seq":102,"timestamp":"2026-12-02T21:16:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 33 detik"}
-{"device_id":"TRK-011","seq":103,"timestamp":"2026-12-02T21:17:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 19 detik"}
-{"device_id":"TRK-017","seq":106,"timestamp":"2026-12-02T21:17:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-001","seq":107,"timestamp":"2026-12-02T21:17:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-015","seq":113,"timestamp":"2026-12-02T21:18:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 16 detik"}
-{"device_id":"TRK-009","seq":116,"timestamp":"2026-12-02T21:19:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 47 detik"}
-{"device_id":"TRK-003","seq":117,"timestamp":"2026-12-02T21:19:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-002","seq":120,"timestamp":"2026-12-02T21:19:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-007","seq":120,"timestamp":"2026-12-02T21:19:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-011","seq":122,"timestamp":"2026-12-02T21:20:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-016","seq":125,"timestamp":"2026-12-02T21:20:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-001","seq":127,"timestamp":"2026-12-02T21:21:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-019","seq":128,"timestamp":"2026-12-02T21:21:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-001","seq":135,"timestamp":"2026-12-02T21:22:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-019","seq":135,"timestamp":"2026-12-02T21:22:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 6 detik"}
-{"device_id":"TRK-018","seq":136,"timestamp":"2026-12-02T21:22:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":138,"timestamp":"2026-12-02T21:22:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 21 detik"}
-{"device_id":"TRK-013","seq":138,"timestamp":"2026-12-02T21:22:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":141,"timestamp":"2026-12-02T21:23:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 33 detik"}
-{"device_id":"TRK-001","seq":143,"timestamp":"2026-12-02T21:23:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-016","seq":144,"timestamp":"2026-12-02T21:23:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-015","seq":145,"timestamp":"2026-12-02T21:24:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-006","seq":146,"timestamp":"2026-12-02T21:24:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-003","seq":147,"timestamp":"2026-12-02T21:24:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-006","seq":147,"timestamp":"2026-12-02T21:24:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":147,"timestamp":"2026-12-02T21:24:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 48 detik"}
-{"device_id":"TRK-006","seq":148,"timestamp":"2026-12-02T21:24:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 71 detik"}
-{"device_id":"TRK-014","seq":150,"timestamp":"2026-12-02T21:24:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-001","seq":154,"timestamp":"2026-12-02T21:25:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 53 detik"}
-{"device_id":"TRK-006","seq":154,"timestamp":"2026-12-02T21:25:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-012","seq":155,"timestamp":"2026-12-02T21:25:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 53 detik"}
-{"device_id":"TRK-013","seq":155,"timestamp":"2026-12-02T21:25:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 16 detik"}
-{"device_id":"TRK-014","seq":155,"timestamp":"2026-12-02T21:25:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 21 detik"}
-{"device_id":"TRK-007","seq":158,"timestamp":"2026-12-02T21:26:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 78 detik"}
-{"device_id":"TRK-013","seq":158,"timestamp":"2026-12-02T21:26:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-006","seq":159,"timestamp":"2026-12-02T21:26:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-020","seq":161,"timestamp":"2026-12-02T21:26:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 66 detik"}
-{"device_id":"TRK-006","seq":165,"timestamp":"2026-12-02T21:27:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-003","seq":167,"timestamp":"2026-12-02T21:27:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-012","seq":169,"timestamp":"2026-12-02T21:28:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":170,"timestamp":"2026-12-02T21:28:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-009","seq":170,"timestamp":"2026-12-02T21:28:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 88 detik"}
-{"device_id":"TRK-019","seq":170,"timestamp":"2026-12-02T21:28:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-007","seq":171,"timestamp":"2026-12-02T21:28:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-011","seq":173,"timestamp":"2026-12-02T21:28:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":174,"timestamp":"2026-12-02T21:28:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-018","seq":174,"timestamp":"2026-12-02T21:28:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-006","seq":175,"timestamp":"2026-12-02T21:29:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-013","seq":175,"timestamp":"2026-12-02T21:29:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-005","seq":177,"timestamp":"2026-12-02T21:29:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":179,"timestamp":"2026-12-02T21:29:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":179,"timestamp":"2026-12-02T21:29:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-016","seq":179,"timestamp":"2026-12-02T21:29:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-008","seq":180,"timestamp":"2026-12-02T21:29:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-014","seq":180,"timestamp":"2026-12-02T21:29:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-005","seq":182,"timestamp":"2026-12-02T21:30:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-014","seq":182,"timestamp":"2026-12-02T21:30:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-019","seq":184,"timestamp":"2026-12-02T21:30:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":185,"timestamp":"2026-12-02T21:30:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-013","seq":185,"timestamp":"2026-12-02T21:30:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 47 detik"}
-{"device_id":"TRK-008","seq":187,"timestamp":"2026-12-02T21:31:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":190,"timestamp":"2026-12-02T21:31:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-010","seq":190,"timestamp":"2026-12-02T21:31:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-015","seq":192,"timestamp":"2026-12-02T21:31:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 49 detik"}
-{"device_id":"TRK-012","seq":193,"timestamp":"2026-12-02T21:32:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-006","seq":197,"timestamp":"2026-12-02T21:32:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-002","seq":199,"timestamp":"2026-12-02T21:33:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 44 detik"}
-{"device_id":"TRK-017","seq":202,"timestamp":"2026-12-02T21:33:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 52 detik"}
-{"device_id":"TRK-015","seq":203,"timestamp":"2026-12-02T21:33:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 77 detik"}
-{"device_id":"TRK-014","seq":205,"timestamp":"2026-12-02T21:34:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-017","seq":205,"timestamp":"2026-12-02T21:34:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-005","seq":207,"timestamp":"2026-12-02T21:34:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-010","seq":207,"timestamp":"2026-12-02T21:34:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-012","seq":207,"timestamp":"2026-12-02T21:34:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-007","seq":209,"timestamp":"2026-12-02T21:34:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-001","seq":210,"timestamp":"2026-12-02T21:34:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-017","seq":210,"timestamp":"2026-12-02T21:34:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 67 detik"}
-{"device_id":"TRK-009","seq":211,"timestamp":"2026-12-02T21:35:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 9 detik"}
-{"device_id":"TRK-009","seq":216,"timestamp":"2026-12-02T21:35:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-013","seq":216,"timestamp":"2026-12-02T21:35:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-015","seq":216,"timestamp":"2026-12-02T21:35:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 69 detik"}
-{"device_id":"TRK-008","seq":218,"timestamp":"2026-12-02T21:36:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-007","seq":221,"timestamp":"2026-12-02T21:36:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 7 detik"}
-{"device_id":"TRK-018","seq":222,"timestamp":"2026-12-02T21:36:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-003","seq":223,"timestamp":"2026-12-02T21:37:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-014","seq":223,"timestamp":"2026-12-02T21:37:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 38 detik"}
-{"device_id":"TRK-012","seq":229,"timestamp":"2026-12-02T21:38:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 76 detik"}
-{"device_id":"TRK-008","seq":232,"timestamp":"2026-12-02T21:38:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-013","seq":233,"timestamp":"2026-12-02T21:38:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-003","seq":235,"timestamp":"2026-12-02T21:39:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 6 detik"}
-{"device_id":"TRK-012","seq":236,"timestamp":"2026-12-02T21:39:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-014","seq":243,"timestamp":"2026-12-02T21:40:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-010","seq":246,"timestamp":"2026-12-02T21:40:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":250,"timestamp":"2026-12-02T21:41:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 80 detik"}
-{"device_id":"TRK-009","seq":250,"timestamp":"2026-12-02T21:41:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-013","seq":251,"timestamp":"2026-12-02T21:41:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-020","seq":253,"timestamp":"2026-12-02T21:42:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 36 detik"}
-{"device_id":"TRK-009","seq":254,"timestamp":"2026-12-02T21:42:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 34 detik"}
-{"device_id":"TRK-013","seq":256,"timestamp":"2026-12-02T21:42:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-014","seq":256,"timestamp":"2026-12-02T21:42:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-018","seq":256,"timestamp":"2026-12-02T21:42:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-012","seq":258,"timestamp":"2026-12-02T21:42:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-010","seq":259,"timestamp":"2026-12-02T21:43:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-018","seq":259,"timestamp":"2026-12-02T21:43:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-017","seq":260,"timestamp":"2026-12-02T21:43:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 63 detik"}
-{"device_id":"TRK-019","seq":271,"timestamp":"2026-12-02T21:45:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 84 detik"}
-{"device_id":"TRK-015","seq":276,"timestamp":"2026-12-02T21:45:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 19 detik"}
-{"device_id":"TRK-011","seq":277,"timestamp":"2026-12-02T21:46:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 73 detik"}
-{"device_id":"TRK-001","seq":281,"timestamp":"2026-12-02T21:46:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-020","seq":281,"timestamp":"2026-12-02T21:46:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 25 detik"}
-{"device_id":"TRK-004","seq":282,"timestamp":"2026-12-02T21:46:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-012","seq":282,"timestamp":"2026-12-02T21:46:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-004","seq":288,"timestamp":"2026-12-02T21:47:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 11 detik"}
-{"device_id":"TRK-014","seq":289,"timestamp":"2026-12-02T21:48:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-009","seq":290,"timestamp":"2026-12-02T21:48:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 30 detik"}
-{"device_id":"TRK-016","seq":290,"timestamp":"2026-12-02T21:48:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 72 detik"}
-{"device_id":"TRK-019","seq":294,"timestamp":"2026-12-02T21:48:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-018","seq":296,"timestamp":"2026-12-02T21:49:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-001","seq":298,"timestamp":"2026-12-02T21:49:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":298,"timestamp":"2026-12-02T21:49:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 38 detik"}
-{"device_id":"TRK-014","seq":301,"timestamp":"2026-12-02T21:50:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-015","seq":302,"timestamp":"2026-12-02T21:50:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-020","seq":307,"timestamp":"2026-12-02T21:51:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-001","seq":309,"timestamp":"2026-12-02T21:51:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-010","seq":309,"timestamp":"2026-12-02T21:51:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-014","seq":309,"timestamp":"2026-12-02T21:51:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-017","seq":309,"timestamp":"2026-12-02T21:51:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 48 detik"}
-{"device_id":"TRK-017","seq":310,"timestamp":"2026-12-02T21:51:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-020","seq":310,"timestamp":"2026-12-02T21:51:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":311,"timestamp":"2026-12-02T21:51:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-005","seq":311,"timestamp":"2026-12-02T21:51:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-019","seq":311,"timestamp":"2026-12-02T21:51:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-010","seq":312,"timestamp":"2026-12-02T21:51:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-008","seq":315,"timestamp":"2026-12-02T21:52:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-015","seq":317,"timestamp":"2026-12-02T21:52:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-014","seq":321,"timestamp":"2026-12-02T21:53:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-014","seq":328,"timestamp":"2026-12-02T21:54:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-011","seq":331,"timestamp":"2026-12-02T21:55:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-006","seq":333,"timestamp":"2026-12-02T21:55:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 18 detik"}
-{"device_id":"TRK-016","seq":333,"timestamp":"2026-12-02T21:55:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-007","seq":336,"timestamp":"2026-12-02T21:55:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 32 detik"}
-{"device_id":"TRK-015","seq":336,"timestamp":"2026-12-02T21:55:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-019","seq":338,"timestamp":"2026-12-02T21:56:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-013","seq":341,"timestamp":"2026-12-02T21:56:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-012","seq":342,"timestamp":"2026-12-02T21:56:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-011","seq":343,"timestamp":"2026-12-02T21:57:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-009","seq":344,"timestamp":"2026-12-02T21:57:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":346,"timestamp":"2026-12-02T21:57:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-011","seq":351,"timestamp":"2026-12-02T21:58:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-019","seq":351,"timestamp":"2026-12-02T21:58:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 20 detik"}
-{"device_id":"TRK-008","seq":354,"timestamp":"2026-12-02T21:58:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-003","seq":356,"timestamp":"2026-12-02T21:59:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-008","seq":356,"timestamp":"2026-12-02T21:59:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-012","seq":357,"timestamp":"2026-12-02T21:59:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 89 detik"}
-{"device_id":"TRK-018","seq":359,"timestamp":"2026-12-02T21:59:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-012","seq":362,"timestamp":"2026-12-02T22:00:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-016","seq":364,"timestamp":"2026-12-02T22:00:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-019","seq":364,"timestamp":"2026-12-02T22:00:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-020","seq":366,"timestamp":"2026-12-02T22:00:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-015","seq":368,"timestamp":"2026-12-02T22:01:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-013","seq":371,"timestamp":"2026-12-02T22:01:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-006","seq":372,"timestamp":"2026-12-02T22:01:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-011","seq":373,"timestamp":"2026-12-02T22:02:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-002","seq":376,"timestamp":"2026-12-02T22:02:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":384,"timestamp":"2026-12-02T22:03:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 26 detik"}
-{"device_id":"TRK-018","seq":384,"timestamp":"2026-12-02T22:03:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 68 detik"}
-{"device_id":"TRK-012","seq":385,"timestamp":"2026-12-02T22:04:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-002","seq":387,"timestamp":"2026-12-02T22:04:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":387,"timestamp":"2026-12-02T22:04:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 54 detik"}
-{"device_id":"TRK-011","seq":387,"timestamp":"2026-12-02T22:04:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-010","seq":388,"timestamp":"2026-12-02T22:04:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 25 detik"}
-{"device_id":"TRK-010","seq":389,"timestamp":"2026-12-02T22:04:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 41 detik"}
-{"device_id":"TRK-012","seq":392,"timestamp":"2026-12-02T22:05:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-006","seq":394,"timestamp":"2026-12-02T22:05:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-014","seq":399,"timestamp":"2026-12-02T22:06:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-010","seq":402,"timestamp":"2026-12-02T22:06:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-011","seq":402,"timestamp":"2026-12-02T22:06:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 30 detik"}
-{"device_id":"TRK-017","seq":403,"timestamp":"2026-12-02T22:07:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 65 detik"}
-{"device_id":"TRK-015","seq":404,"timestamp":"2026-12-02T22:07:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-017","seq":407,"timestamp":"2026-12-02T22:07:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 42 detik"}
-{"device_id":"TRK-009","seq":408,"timestamp":"2026-12-02T22:07:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 14 detik"}
-{"device_id":"TRK-017","seq":408,"timestamp":"2026-12-02T22:07:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 60 detik"}
-{"device_id":"TRK-006","seq":409,"timestamp":"2026-12-02T22:08:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":413,"timestamp":"2026-12-02T22:08:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 5 detik"}
-{"device_id":"TRK-008","seq":413,"timestamp":"2026-12-02T22:08:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-002","seq":420,"timestamp":"2026-12-02T22:09:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 35 detik"}
-{"device_id":"TRK-011","seq":420,"timestamp":"2026-12-02T22:09:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":422,"timestamp":"2026-12-02T22:10:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 57 detik"}
-{"device_id":"TRK-013","seq":422,"timestamp":"2026-12-02T22:10:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-020","seq":423,"timestamp":"2026-12-02T22:10:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-005","seq":424,"timestamp":"2026-12-02T22:10:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-011","seq":426,"timestamp":"2026-12-02T22:10:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-009","seq":429,"timestamp":"2026-12-02T22:11:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-020","seq":430,"timestamp":"2026-12-02T22:11:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":431,"timestamp":"2026-12-02T22:11:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 62 detik"}
-{"device_id":"TRK-013","seq":431,"timestamp":"2026-12-02T22:11:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-006","seq":432,"timestamp":"2026-12-02T22:11:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 16 detik"}
-{"device_id":"TRK-007","seq":432,"timestamp":"2026-12-02T22:11:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-019","seq":432,"timestamp":"2026-12-02T22:11:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-009","seq":433,"timestamp":"2026-12-02T22:12:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":434,"timestamp":"2026-12-02T22:12:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-017","seq":436,"timestamp":"2026-12-02T22:12:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-007","seq":443,"timestamp":"2026-12-02T22:13:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-019","seq":443,"timestamp":"2026-12-02T22:13:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-002","seq":444,"timestamp":"2026-12-02T22:13:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 36 detik"}
-{"device_id":"TRK-012","seq":444,"timestamp":"2026-12-02T22:13:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-015","seq":445,"timestamp":"2026-12-02T22:14:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-015","seq":449,"timestamp":"2026-12-02T22:14:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 10 detik"}
-{"device_id":"TRK-017","seq":452,"timestamp":"2026-12-02T22:15:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-001","seq":453,"timestamp":"2026-12-02T22:15:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-007","seq":453,"timestamp":"2026-12-02T22:15:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-006","seq":456,"timestamp":"2026-12-02T22:15:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 74 detik"}
-{"device_id":"TRK-016","seq":456,"timestamp":"2026-12-02T22:15:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 32 detik"}
-{"device_id":"TRK-019","seq":458,"timestamp":"2026-12-02T22:16:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 39 detik"}
-{"device_id":"TRK-020","seq":464,"timestamp":"2026-12-02T22:17:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-017","seq":465,"timestamp":"2026-12-02T22:17:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 69 detik"}
-{"device_id":"TRK-019","seq":471,"timestamp":"2026-12-02T22:18:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-015","seq":472,"timestamp":"2026-12-02T22:18:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-014","seq":475,"timestamp":"2026-12-02T22:19:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-011","seq":476,"timestamp":"2026-12-02T22:19:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 52 detik"}
-{"device_id":"TRK-012","seq":477,"timestamp":"2026-12-02T22:19:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 10 detik"}
-{"device_id":"TRK-017","seq":479,"timestamp":"2026-12-02T22:19:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":481,"timestamp":"2026-12-02T22:20:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 39 detik"}
-{"device_id":"TRK-012","seq":481,"timestamp":"2026-12-02T22:20:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 73 detik"}
-{"device_id":"TRK-006","seq":482,"timestamp":"2026-12-02T22:20:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-018","seq":484,"timestamp":"2026-12-02T22:20:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 49 detik"}
-{"device_id":"TRK-016","seq":485,"timestamp":"2026-12-02T22:20:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-003","seq":488,"timestamp":"2026-12-02T22:21:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-014","seq":488,"timestamp":"2026-12-02T22:21:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 41 detik"}
-{"device_id":"TRK-020","seq":493,"timestamp":"2026-12-02T22:22:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-013","seq":495,"timestamp":"2026-12-02T22:22:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 55 detik"}
-{"device_id":"TRK-010","seq":496,"timestamp":"2026-12-02T22:22:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-020","seq":496,"timestamp":"2026-12-02T22:22:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-009","seq":498,"timestamp":"2026-12-02T22:22:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":500,"timestamp":"2026-12-02T22:23:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 39 detik"}
-{"device_id":"TRK-017","seq":500,"timestamp":"2026-12-02T22:23:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-008","seq":503,"timestamp":"2026-12-02T22:23:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-019","seq":504,"timestamp":"2026-12-02T22:23:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 45 detik"}
-{"device_id":"TRK-008","seq":505,"timestamp":"2026-12-02T22:24:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-017","seq":507,"timestamp":"2026-12-02T22:24:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-010","seq":511,"timestamp":"2026-12-02T22:25:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 75 detik"}
-{"device_id":"TRK-015","seq":511,"timestamp":"2026-12-02T22:25:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-005","seq":512,"timestamp":"2026-12-02T22:25:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-012","seq":512,"timestamp":"2026-12-02T22:25:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":514,"timestamp":"2026-12-02T22:25:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-006","seq":517,"timestamp":"2026-12-02T22:26:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-008","seq":517,"timestamp":"2026-12-02T22:26:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 76 detik"}
-{"device_id":"TRK-018","seq":521,"timestamp":"2026-12-02T22:26:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-015","seq":522,"timestamp":"2026-12-02T22:26:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-010","seq":525,"timestamp":"2026-12-02T22:27:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":526,"timestamp":"2026-12-02T22:27:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 24 detik"}
-{"device_id":"TRK-001","seq":528,"timestamp":"2026-12-02T22:27:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 23 detik"}
-{"device_id":"TRK-008","seq":529,"timestamp":"2026-12-02T22:28:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-013","seq":531,"timestamp":"2026-12-02T22:28:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 19 detik"}
-{"device_id":"TRK-014","seq":533,"timestamp":"2026-12-02T22:28:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-019","seq":533,"timestamp":"2026-12-02T22:28:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 62 detik"}
-{"device_id":"TRK-002","seq":534,"timestamp":"2026-12-02T22:28:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-015","seq":534,"timestamp":"2026-12-02T22:28:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":535,"timestamp":"2026-12-02T22:29:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-020","seq":535,"timestamp":"2026-12-02T22:29:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-010","seq":536,"timestamp":"2026-12-02T22:29:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":537,"timestamp":"2026-12-02T22:29:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 29 detik"}
-{"device_id":"TRK-007","seq":538,"timestamp":"2026-12-02T22:29:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 31 detik"}
-{"device_id":"TRK-009","seq":541,"timestamp":"2026-12-02T22:30:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-004","seq":542,"timestamp":"2026-12-02T22:30:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-013","seq":542,"timestamp":"2026-12-02T22:30:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-003","seq":543,"timestamp":"2026-12-02T22:30:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-013","seq":547,"timestamp":"2026-12-02T22:31:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 46 detik"}
-{"device_id":"TRK-017","seq":548,"timestamp":"2026-12-02T22:31:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-003","seq":550,"timestamp":"2026-12-02T22:31:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 20 detik"}
-{"device_id":"TRK-019","seq":550,"timestamp":"2026-12-02T22:31:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 71 detik"}
-{"device_id":"TRK-013","seq":551,"timestamp":"2026-12-02T22:31:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-018","seq":551,"timestamp":"2026-12-02T22:31:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 43 detik"}
-{"device_id":"TRK-007","seq":552,"timestamp":"2026-12-02T22:31:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-011","seq":552,"timestamp":"2026-12-02T22:31:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-020","seq":552,"timestamp":"2026-12-02T22:31:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 36 detik"}
-{"device_id":"TRK-016","seq":553,"timestamp":"2026-12-02T22:32:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 62 detik"}
-{"device_id":"TRK-019","seq":556,"timestamp":"2026-12-02T22:32:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 33 detik"}
-{"device_id":"TRK-006","seq":558,"timestamp":"2026-12-02T22:32:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-012","seq":561,"timestamp":"2026-12-02T22:33:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-004","seq":562,"timestamp":"2026-12-02T22:33:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-006","seq":563,"timestamp":"2026-12-02T22:33:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 70 detik"}
-{"device_id":"TRK-018","seq":566,"timestamp":"2026-12-02T22:34:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 71 detik"}
-{"device_id":"TRK-009","seq":567,"timestamp":"2026-12-02T22:34:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-007","seq":568,"timestamp":"2026-12-02T22:34:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 64 detik"}
-{"device_id":"TRK-008","seq":569,"timestamp":"2026-12-02T22:34:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 45 detik"}
-{"device_id":"TRK-001","seq":571,"timestamp":"2026-12-02T22:35:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-006","seq":571,"timestamp":"2026-12-02T22:35:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-013","seq":573,"timestamp":"2026-12-02T22:35:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-010","seq":583,"timestamp":"2026-12-02T22:37:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-007","seq":586,"timestamp":"2026-12-02T22:37:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 30 detik"}
-{"device_id":"TRK-012","seq":586,"timestamp":"2026-12-02T22:37:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 35 detik"}
-{"device_id":"TRK-020","seq":586,"timestamp":"2026-12-02T22:37:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 87 detik"}
-{"device_id":"TRK-016","seq":588,"timestamp":"2026-12-02T22:37:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-015","seq":590,"timestamp":"2026-12-02T22:38:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 69 detik"}
-{"device_id":"TRK-004","seq":593,"timestamp":"2026-12-02T22:38:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 39 detik"}
-{"device_id":"TRK-005","seq":594,"timestamp":"2026-12-02T22:38:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 84 detik"}
-{"device_id":"TRK-006","seq":594,"timestamp":"2026-12-02T22:38:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-007","seq":594,"timestamp":"2026-12-02T22:38:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":594,"timestamp":"2026-12-02T22:38:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-015","seq":595,"timestamp":"2026-12-02T22:39:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-017","seq":595,"timestamp":"2026-12-02T22:39:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-003","seq":598,"timestamp":"2026-12-02T22:39:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":600,"timestamp":"2026-12-02T22:39:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-014","seq":601,"timestamp":"2026-12-02T22:40:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-003","seq":605,"timestamp":"2026-12-02T22:40:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 20 detik"}
-{"device_id":"TRK-006","seq":605,"timestamp":"2026-12-02T22:40:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-011","seq":605,"timestamp":"2026-12-02T22:40:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 62 detik"}
-{"device_id":"TRK-012","seq":605,"timestamp":"2026-12-02T22:40:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 5 detik"}
-{"device_id":"TRK-010","seq":607,"timestamp":"2026-12-02T22:41:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 59 detik"}
-{"device_id":"TRK-004","seq":610,"timestamp":"2026-12-02T22:41:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-001","seq":621,"timestamp":"2026-12-02T22:43:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-004","seq":621,"timestamp":"2026-12-02T22:43:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":621,"timestamp":"2026-12-02T22:43:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-007","seq":622,"timestamp":"2026-12-02T22:43:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-016","seq":623,"timestamp":"2026-12-02T22:43:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-017","seq":623,"timestamp":"2026-12-02T22:43:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-005","seq":625,"timestamp":"2026-12-02T22:44:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 7 detik"}
-{"device_id":"TRK-007","seq":631,"timestamp":"2026-12-02T22:45:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 11 detik"}
-{"device_id":"TRK-013","seq":633,"timestamp":"2026-12-02T22:45:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 74 detik"}
-{"device_id":"TRK-002","seq":634,"timestamp":"2026-12-02T22:45:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-009","seq":635,"timestamp":"2026-12-02T22:45:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 50 detik"}
-{"device_id":"TRK-005","seq":637,"timestamp":"2026-12-02T22:46:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-012","seq":642,"timestamp":"2026-12-02T22:46:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 69 detik"}
-{"device_id":"TRK-014","seq":642,"timestamp":"2026-12-02T22:46:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 21 detik"}
-{"device_id":"TRK-007","seq":643,"timestamp":"2026-12-02T22:47:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-012","seq":643,"timestamp":"2026-12-02T22:47:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-020","seq":644,"timestamp":"2026-12-02T22:47:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-001","seq":645,"timestamp":"2026-12-02T22:47:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-010","seq":645,"timestamp":"2026-12-02T22:47:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 82 detik"}
-{"device_id":"TRK-014","seq":646,"timestamp":"2026-12-02T22:47:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-019","seq":646,"timestamp":"2026-12-02T22:47:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 22 detik"}
-{"device_id":"TRK-009","seq":648,"timestamp":"2026-12-02T22:47:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 60 detik"}
-{"device_id":"TRK-003","seq":653,"timestamp":"2026-12-02T22:48:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-011","seq":653,"timestamp":"2026-12-02T22:48:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-006","seq":658,"timestamp":"2026-12-02T22:49:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 36 detik"}
-{"device_id":"TRK-009","seq":658,"timestamp":"2026-12-02T22:49:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-019","seq":658,"timestamp":"2026-12-02T22:49:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":663,"timestamp":"2026-12-02T22:50:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-005","seq":664,"timestamp":"2026-12-02T22:50:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-010","seq":664,"timestamp":"2026-12-02T22:50:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":666,"timestamp":"2026-12-02T22:50:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 90 detik"}
-{"device_id":"TRK-014","seq":667,"timestamp":"2026-12-02T22:51:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-013","seq":669,"timestamp":"2026-12-02T22:51:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-009","seq":672,"timestamp":"2026-12-02T22:51:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":673,"timestamp":"2026-12-02T22:52:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 11 detik"}
-{"device_id":"TRK-006","seq":676,"timestamp":"2026-12-02T22:52:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-011","seq":678,"timestamp":"2026-12-02T22:52:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-013","seq":679,"timestamp":"2026-12-02T22:53:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":682,"timestamp":"2026-12-02T22:53:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 86 detik"}
-{"device_id":"TRK-004","seq":685,"timestamp":"2026-12-02T22:54:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":687,"timestamp":"2026-12-02T22:54:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-018","seq":691,"timestamp":"2026-12-02T22:55:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":695,"timestamp":"2026-12-02T22:55:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":696,"timestamp":"2026-12-02T22:55:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-020","seq":696,"timestamp":"2026-12-02T22:55:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 79 detik"}
-{"device_id":"TRK-001","seq":697,"timestamp":"2026-12-02T22:56:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 31 detik"}
-{"device_id":"TRK-015","seq":700,"timestamp":"2026-12-02T22:56:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 23 detik"}
-{"device_id":"TRK-014","seq":701,"timestamp":"2026-12-02T22:56:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 55 detik"}
-{"device_id":"TRK-012","seq":702,"timestamp":"2026-12-02T22:56:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-003","seq":703,"timestamp":"2026-12-02T22:57:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-015","seq":704,"timestamp":"2026-12-02T22:57:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 66 detik"}
-{"device_id":"TRK-012","seq":708,"timestamp":"2026-12-02T22:57:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-005","seq":710,"timestamp":"2026-12-02T22:58:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-009","seq":710,"timestamp":"2026-12-02T22:58:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 36 detik"}
-{"device_id":"TRK-013","seq":710,"timestamp":"2026-12-02T22:58:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-010","seq":711,"timestamp":"2026-12-02T22:58:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-020","seq":712,"timestamp":"2026-12-02T22:58:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":718,"timestamp":"2026-12-02T22:59:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-009","seq":719,"timestamp":"2026-12-02T22:59:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 40 detik"}
-{"device_id":"TRK-005","seq":720,"timestamp":"2026-12-02T22:59:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-014","seq":721,"timestamp":"2026-12-02T23:00:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-015","seq":721,"timestamp":"2026-12-02T23:00:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-019","seq":721,"timestamp":"2026-12-02T23:00:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 81 detik"}
-{"device_id":"TRK-010","seq":722,"timestamp":"2026-12-02T23:00:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-010","seq":723,"timestamp":"2026-12-02T23:00:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-013","seq":724,"timestamp":"2026-12-02T23:00:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 53 detik"}
-{"device_id":"TRK-019","seq":728,"timestamp":"2026-12-02T23:01:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":730,"timestamp":"2026-12-02T23:01:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-009","seq":731,"timestamp":"2026-12-02T23:01:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-012","seq":732,"timestamp":"2026-12-02T23:01:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-020","seq":732,"timestamp":"2026-12-02T23:01:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-020","seq":733,"timestamp":"2026-12-02T23:02:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 69 detik"}
-{"device_id":"TRK-016","seq":734,"timestamp":"2026-12-02T23:02:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-007","seq":735,"timestamp":"2026-12-02T23:02:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-007","seq":737,"timestamp":"2026-12-02T23:02:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-015","seq":737,"timestamp":"2026-12-02T23:02:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-007","seq":738,"timestamp":"2026-12-02T23:02:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-009","seq":740,"timestamp":"2026-12-02T23:03:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-018","seq":741,"timestamp":"2026-12-02T23:03:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":742,"timestamp":"2026-12-02T23:03:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-005","seq":742,"timestamp":"2026-12-02T23:03:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 52 detik"}
-{"device_id":"TRK-001","seq":743,"timestamp":"2026-12-02T23:03:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-001","seq":744,"timestamp":"2026-12-02T23:03:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 63 detik"}
-{"device_id":"TRK-011","seq":747,"timestamp":"2026-12-02T23:04:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-009","seq":748,"timestamp":"2026-12-02T23:04:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-014","seq":749,"timestamp":"2026-12-02T23:04:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 10 detik"}
-{"device_id":"TRK-015","seq":749,"timestamp":"2026-12-02T23:04:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 39 detik"}
-{"device_id":"TRK-015","seq":751,"timestamp":"2026-12-02T23:05:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-003","seq":754,"timestamp":"2026-12-02T23:05:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-012","seq":754,"timestamp":"2026-12-02T23:05:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 80 detik"}
-{"device_id":"TRK-012","seq":757,"timestamp":"2026-12-02T23:06:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-001","seq":761,"timestamp":"2026-12-02T23:06:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-015","seq":762,"timestamp":"2026-12-02T23:06:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 86 detik"}
-{"device_id":"TRK-014","seq":763,"timestamp":"2026-12-02T23:07:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 36 detik"}
-{"device_id":"TRK-019","seq":765,"timestamp":"2026-12-02T23:07:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":766,"timestamp":"2026-12-02T23:07:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 86 detik"}
-{"device_id":"TRK-011","seq":766,"timestamp":"2026-12-02T23:07:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-020","seq":766,"timestamp":"2026-12-02T23:07:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-004","seq":767,"timestamp":"2026-12-02T23:07:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 60 detik"}
-{"device_id":"TRK-007","seq":768,"timestamp":"2026-12-02T23:07:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 52 detik"}
-{"device_id":"TRK-012","seq":768,"timestamp":"2026-12-02T23:07:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-018","seq":769,"timestamp":"2026-12-02T23:08:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":771,"timestamp":"2026-12-02T23:08:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 70 detik"}
-{"device_id":"TRK-007","seq":775,"timestamp":"2026-12-02T23:09:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":785,"timestamp":"2026-12-02T23:10:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-006","seq":788,"timestamp":"2026-12-02T23:11:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-019","seq":788,"timestamp":"2026-12-02T23:11:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 12 detik"}
-{"device_id":"TRK-011","seq":790,"timestamp":"2026-12-02T23:11:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 56 detik"}
-{"device_id":"TRK-005","seq":791,"timestamp":"2026-12-02T23:11:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-019","seq":795,"timestamp":"2026-12-02T23:12:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-001","seq":798,"timestamp":"2026-12-02T23:12:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-012","seq":798,"timestamp":"2026-12-02T23:12:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":799,"timestamp":"2026-12-02T23:13:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 30 detik"}
-{"device_id":"TRK-011","seq":799,"timestamp":"2026-12-02T23:13:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-018","seq":802,"timestamp":"2026-12-02T23:13:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-006","seq":803,"timestamp":"2026-12-02T23:13:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":806,"timestamp":"2026-12-02T23:14:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-003","seq":807,"timestamp":"2026-12-02T23:14:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 20 detik"}
-{"device_id":"TRK-014","seq":807,"timestamp":"2026-12-02T23:14:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-010","seq":808,"timestamp":"2026-12-02T23:14:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":810,"timestamp":"2026-12-02T23:14:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 11 detik"}
-{"device_id":"TRK-008","seq":811,"timestamp":"2026-12-02T23:15:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-003","seq":812,"timestamp":"2026-12-02T23:15:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 7 detik"}
-{"device_id":"TRK-007","seq":816,"timestamp":"2026-12-02T23:15:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 45 detik"}
-{"device_id":"TRK-006","seq":818,"timestamp":"2026-12-02T23:16:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 29 detik"}
-{"device_id":"TRK-019","seq":818,"timestamp":"2026-12-02T23:16:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-012","seq":821,"timestamp":"2026-12-02T23:16:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 44 detik"}
-{"device_id":"TRK-016","seq":822,"timestamp":"2026-12-02T23:16:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-003","seq":824,"timestamp":"2026-12-02T23:17:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-008","seq":826,"timestamp":"2026-12-02T23:17:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":827,"timestamp":"2026-12-02T23:17:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-006","seq":827,"timestamp":"2026-12-02T23:17:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":828,"timestamp":"2026-12-02T23:17:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-001","seq":829,"timestamp":"2026-12-02T23:18:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-003","seq":831,"timestamp":"2026-12-02T23:18:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-017","seq":831,"timestamp":"2026-12-02T23:18:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-017","seq":834,"timestamp":"2026-12-02T23:18:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-011","seq":836,"timestamp":"2026-12-02T23:19:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-001","seq":838,"timestamp":"2026-12-02T23:19:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-019","seq":838,"timestamp":"2026-12-02T23:19:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-017","seq":841,"timestamp":"2026-12-02T23:20:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-013","seq":843,"timestamp":"2026-12-02T23:20:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-001","seq":845,"timestamp":"2026-12-02T23:20:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 5 detik"}
-{"device_id":"TRK-006","seq":845,"timestamp":"2026-12-02T23:20:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 9 detik"}
-{"device_id":"TRK-014","seq":847,"timestamp":"2026-12-02T23:21:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-003","seq":849,"timestamp":"2026-12-02T23:21:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-019","seq":851,"timestamp":"2026-12-02T23:21:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-015","seq":854,"timestamp":"2026-12-02T23:22:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-014","seq":856,"timestamp":"2026-12-02T23:22:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-018","seq":858,"timestamp":"2026-12-02T23:22:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-002","seq":859,"timestamp":"2026-12-02T23:23:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-013","seq":862,"timestamp":"2026-12-02T23:23:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 30 detik"}
-{"device_id":"TRK-017","seq":862,"timestamp":"2026-12-02T23:23:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-012","seq":863,"timestamp":"2026-12-02T23:23:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 6 detik"}
-{"device_id":"TRK-015","seq":870,"timestamp":"2026-12-02T23:24:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-012","seq":871,"timestamp":"2026-12-02T23:25:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-018","seq":873,"timestamp":"2026-12-02T23:25:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-020","seq":873,"timestamp":"2026-12-02T23:25:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-009","seq":875,"timestamp":"2026-12-02T23:25:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 88 detik"}
-{"device_id":"TRK-017","seq":878,"timestamp":"2026-12-02T23:26:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-001","seq":880,"timestamp":"2026-12-02T23:26:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-014","seq":882,"timestamp":"2026-12-02T23:26:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 7 detik"}
-{"device_id":"TRK-011","seq":883,"timestamp":"2026-12-02T23:27:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-016","seq":884,"timestamp":"2026-12-02T23:27:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 34 detik"}
-{"device_id":"TRK-001","seq":887,"timestamp":"2026-12-02T23:27:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 72 detik"}
-{"device_id":"TRK-009","seq":887,"timestamp":"2026-12-02T23:27:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-010","seq":888,"timestamp":"2026-12-02T23:27:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-019","seq":892,"timestamp":"2026-12-02T23:28:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-013","seq":893,"timestamp":"2026-12-02T23:28:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 86 detik"}
-{"device_id":"TRK-011","seq":897,"timestamp":"2026-12-02T23:29:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-019","seq":900,"timestamp":"2026-12-02T23:29:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-013","seq":903,"timestamp":"2026-12-02T23:30:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-006","seq":904,"timestamp":"2026-12-02T23:30:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-016","seq":904,"timestamp":"2026-12-02T23:30:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":906,"timestamp":"2026-12-02T23:30:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-006","seq":909,"timestamp":"2026-12-02T23:31:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-010","seq":910,"timestamp":"2026-12-02T23:31:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-004","seq":916,"timestamp":"2026-12-02T23:32:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 22 detik"}
-{"device_id":"TRK-009","seq":919,"timestamp":"2026-12-02T23:33:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-010","seq":919,"timestamp":"2026-12-02T23:33:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 9 detik"}
-{"device_id":"TRK-011","seq":920,"timestamp":"2026-12-02T23:33:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 72 detik"}
-{"device_id":"TRK-002","seq":925,"timestamp":"2026-12-02T23:34:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-007","seq":926,"timestamp":"2026-12-02T23:34:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 60 detik"}
-{"device_id":"TRK-009","seq":926,"timestamp":"2026-12-02T23:34:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-003","seq":927,"timestamp":"2026-12-02T23:34:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 62 detik"}
-{"device_id":"TRK-011","seq":929,"timestamp":"2026-12-02T23:34:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":931,"timestamp":"2026-12-02T23:35:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 44 detik"}
-{"device_id":"TRK-003","seq":933,"timestamp":"2026-12-02T23:35:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 44 detik"}
-{"device_id":"TRK-008","seq":934,"timestamp":"2026-12-02T23:35:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-017","seq":935,"timestamp":"2026-12-02T23:35:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":936,"timestamp":"2026-12-02T23:35:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 24 detik"}
-{"device_id":"TRK-010","seq":941,"timestamp":"2026-12-02T23:36:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 82 detik"}
-{"device_id":"TRK-015","seq":943,"timestamp":"2026-12-02T23:37:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-017","seq":945,"timestamp":"2026-12-02T23:37:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-003","seq":949,"timestamp":"2026-12-02T23:38:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-016","seq":949,"timestamp":"2026-12-02T23:38:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-007","seq":950,"timestamp":"2026-12-02T23:38:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 19 detik"}
-{"device_id":"TRK-013","seq":952,"timestamp":"2026-12-02T23:38:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 56 detik"}
-{"device_id":"TRK-019","seq":952,"timestamp":"2026-12-02T23:38:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-016","seq":954,"timestamp":"2026-12-02T23:38:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":955,"timestamp":"2026-12-02T23:39:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-011","seq":956,"timestamp":"2026-12-02T23:39:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 54 detik"}
-{"device_id":"TRK-012","seq":958,"timestamp":"2026-12-02T23:39:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 88 detik"}
-{"device_id":"TRK-014","seq":958,"timestamp":"2026-12-02T23:39:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-007","seq":961,"timestamp":"2026-12-02T23:40:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 29 detik"}
-{"device_id":"TRK-017","seq":962,"timestamp":"2026-12-02T23:40:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-009","seq":963,"timestamp":"2026-12-02T23:40:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-014","seq":964,"timestamp":"2026-12-02T23:40:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 62 detik"}
-{"device_id":"TRK-006","seq":967,"timestamp":"2026-12-02T23:41:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-013","seq":968,"timestamp":"2026-12-02T23:41:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-017","seq":970,"timestamp":"2026-12-02T23:41:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 53 detik"}
-{"device_id":"TRK-012","seq":974,"timestamp":"2026-12-02T23:42:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 61 detik"}
-{"device_id":"TRK-007","seq":975,"timestamp":"2026-12-02T23:42:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-009","seq":976,"timestamp":"2026-12-02T23:42:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 65 detik"}
-{"device_id":"TRK-006","seq":980,"timestamp":"2026-12-02T23:43:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-001","seq":983,"timestamp":"2026-12-02T23:43:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 30 detik"}
-{"device_id":"TRK-004","seq":983,"timestamp":"2026-12-02T23:43:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-010","seq":983,"timestamp":"2026-12-02T23:43:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-011","seq":987,"timestamp":"2026-12-02T23:44:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 34 detik"}
-{"device_id":"TRK-005","seq":992,"timestamp":"2026-12-02T23:45:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 9 detik"}
-{"device_id":"TRK-009","seq":994,"timestamp":"2026-12-02T23:45:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 68 detik"}
-{"device_id":"TRK-010","seq":997,"timestamp":"2026-12-02T23:46:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-014","seq":997,"timestamp":"2026-12-02T23:46:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-007","seq":999,"timestamp":"2026-12-02T23:46:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 62 detik"}
-{"device_id":"TRK-009","seq":1000,"timestamp":"2026-12-02T23:46:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 71 detik"}
-{"device_id":"TRK-002","seq":1004,"timestamp":"2026-12-02T23:47:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 19 detik"}
-{"device_id":"TRK-008","seq":1004,"timestamp":"2026-12-02T23:47:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-002","seq":1007,"timestamp":"2026-12-02T23:47:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 29 detik"}
-{"device_id":"TRK-009","seq":1010,"timestamp":"2026-12-02T23:48:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-008","seq":1011,"timestamp":"2026-12-02T23:48:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-011","seq":1011,"timestamp":"2026-12-02T23:48:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-002","seq":1012,"timestamp":"2026-12-02T23:48:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-016","seq":1016,"timestamp":"2026-12-02T23:49:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-014","seq":1019,"timestamp":"2026-12-02T23:49:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-020","seq":1021,"timestamp":"2026-12-02T23:50:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-011","seq":1022,"timestamp":"2026-12-02T23:50:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 11 detik"}
-{"device_id":"TRK-019","seq":1024,"timestamp":"2026-12-02T23:50:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-010","seq":1026,"timestamp":"2026-12-02T23:50:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-011","seq":1027,"timestamp":"2026-12-02T23:51:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 17 detik"}
-{"device_id":"TRK-003","seq":1029,"timestamp":"2026-12-02T23:51:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-019","seq":1029,"timestamp":"2026-12-02T23:51:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 30 detik"}
-{"device_id":"TRK-011","seq":1032,"timestamp":"2026-12-02T23:51:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 56 detik"}
-{"device_id":"TRK-015","seq":1035,"timestamp":"2026-12-02T23:52:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 80 detik"}
-{"device_id":"TRK-006","seq":1037,"timestamp":"2026-12-02T23:52:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 7 detik"}
-{"device_id":"TRK-004","seq":1038,"timestamp":"2026-12-02T23:52:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-007","seq":1040,"timestamp":"2026-12-02T23:53:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-010","seq":1041,"timestamp":"2026-12-02T23:53:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-016","seq":1044,"timestamp":"2026-12-02T23:53:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-001","seq":1046,"timestamp":"2026-12-02T23:54:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-017","seq":1046,"timestamp":"2026-12-02T23:54:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":1048,"timestamp":"2026-12-02T23:54:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 76 detik"}
-{"device_id":"TRK-009","seq":1050,"timestamp":"2026-12-02T23:54:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-017","seq":1050,"timestamp":"2026-12-02T23:54:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-007","seq":1052,"timestamp":"2026-12-02T23:55:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 66 detik"}
-{"device_id":"TRK-008","seq":1055,"timestamp":"2026-12-02T23:55:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-001","seq":1056,"timestamp":"2026-12-02T23:55:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-002","seq":1056,"timestamp":"2026-12-02T23:55:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-002","seq":1058,"timestamp":"2026-12-02T23:56:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 48 detik"}
-{"device_id":"TRK-007","seq":1058,"timestamp":"2026-12-02T23:56:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-014","seq":1058,"timestamp":"2026-12-02T23:56:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-004","seq":1060,"timestamp":"2026-12-02T23:56:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-018","seq":1062,"timestamp":"2026-12-02T23:56:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-004","seq":1064,"timestamp":"2026-12-02T23:57:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 55 detik"}
-{"device_id":"TRK-011","seq":1067,"timestamp":"2026-12-02T23:57:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
-{"device_id":"TRK-001","seq":1070,"timestamp":"2026-12-02T23:58:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
-{"device_id":"TRK-009","seq":1070,"timestamp":"2026-12-02T23:58:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 63 detik"}
-{"device_id":"TRK-016","seq":1071,"timestamp":"2026-12-02T23:58:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-018","seq":1071,"timestamp":"2026-12-02T23:58:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 8 detik"}
-{"device_id":"TRK-018","seq":1074,"timestamp":"2026-12-02T23:58:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 43 detik"}
-{"device_id":"TRK-002","seq":1076,"timestamp":"2026-12-02T23:59:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 12 detik"}
-{"device_id":"TRK-012","seq":1078,"timestamp":"2026-12-02T23:59:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
-{"device_id":"TRK-005","seq":1080,"timestamp":"2026-12-02T23:59:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-015","seq":7,"timestamp":"2026-12-02T21:01:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 69 detik"}
+{"device_id":"TRK-007","seq":8,"timestamp":"2026-12-02T21:01:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":13,"timestamp":"2026-12-02T21:02:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":16,"timestamp":"2026-12-02T21:02:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-004","seq":16,"timestamp":"2026-12-02T21:02:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-009","seq":17,"timestamp":"2026-12-02T21:02:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 39 detik"}
+{"device_id":"TRK-012","seq":17,"timestamp":"2026-12-02T21:02:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-019","seq":17,"timestamp":"2026-12-02T21:02:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":18,"timestamp":"2026-12-02T21:02:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-003","seq":19,"timestamp":"2026-12-02T21:03:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 34 detik"}
+{"device_id":"TRK-011","seq":19,"timestamp":"2026-12-02T21:03:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 86 detik"}
+{"device_id":"TRK-012","seq":22,"timestamp":"2026-12-02T21:03:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-002","seq":23,"timestamp":"2026-12-02T21:03:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 33 detik"}
+{"device_id":"TRK-007","seq":23,"timestamp":"2026-12-02T21:03:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-020","seq":23,"timestamp":"2026-12-02T21:03:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-011","seq":24,"timestamp":"2026-12-02T21:03:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-016","seq":28,"timestamp":"2026-12-02T21:04:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 87 detik"}
+{"device_id":"TRK-018","seq":30,"timestamp":"2026-12-02T21:04:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-016","seq":32,"timestamp":"2026-12-02T21:05:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-002","seq":33,"timestamp":"2026-12-02T21:05:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 60 detik"}
+{"device_id":"TRK-007","seq":39,"timestamp":"2026-12-02T21:06:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-009","seq":39,"timestamp":"2026-12-02T21:06:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 49 detik"}
+{"device_id":"TRK-014","seq":39,"timestamp":"2026-12-02T21:06:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 41 detik"}
+{"device_id":"TRK-003","seq":42,"timestamp":"2026-12-02T21:06:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-019","seq":43,"timestamp":"2026-12-02T21:07:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-006","seq":44,"timestamp":"2026-12-02T21:07:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 6 detik"}
+{"device_id":"TRK-014","seq":52,"timestamp":"2026-12-02T21:08:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 64 detik"}
+{"device_id":"TRK-017","seq":54,"timestamp":"2026-12-02T21:08:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-011","seq":57,"timestamp":"2026-12-02T21:09:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-019","seq":58,"timestamp":"2026-12-02T21:09:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-020","seq":58,"timestamp":"2026-12-02T21:09:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 36 detik"}
+{"device_id":"TRK-002","seq":59,"timestamp":"2026-12-02T21:09:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":59,"timestamp":"2026-12-02T21:09:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-005","seq":61,"timestamp":"2026-12-02T21:10:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-005","seq":62,"timestamp":"2026-12-02T21:10:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 60 detik"}
+{"device_id":"TRK-005","seq":66,"timestamp":"2026-12-02T21:10:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":67,"timestamp":"2026-12-02T21:11:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-007","seq":71,"timestamp":"2026-12-02T21:11:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-017","seq":71,"timestamp":"2026-12-02T21:11:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 71 detik"}
+{"device_id":"TRK-014","seq":72,"timestamp":"2026-12-02T21:11:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-018","seq":72,"timestamp":"2026-12-02T21:11:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 65 detik"}
+{"device_id":"TRK-008","seq":77,"timestamp":"2026-12-02T21:12:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 55 detik"}
+{"device_id":"TRK-017","seq":78,"timestamp":"2026-12-02T21:12:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-018","seq":78,"timestamp":"2026-12-02T21:12:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-008","seq":79,"timestamp":"2026-12-02T21:13:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-017","seq":79,"timestamp":"2026-12-02T21:13:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-002","seq":83,"timestamp":"2026-12-02T21:13:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":83,"timestamp":"2026-12-02T21:13:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 27 detik"}
+{"device_id":"TRK-001","seq":86,"timestamp":"2026-12-02T21:14:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-002","seq":86,"timestamp":"2026-12-02T21:14:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 88 detik"}
+{"device_id":"TRK-010","seq":87,"timestamp":"2026-12-02T21:14:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-008","seq":90,"timestamp":"2026-12-02T21:14:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":90,"timestamp":"2026-12-02T21:14:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-010","seq":92,"timestamp":"2026-12-02T21:15:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-018","seq":92,"timestamp":"2026-12-02T21:15:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 61 detik"}
+{"device_id":"TRK-004","seq":93,"timestamp":"2026-12-02T21:15:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-020","seq":93,"timestamp":"2026-12-02T21:15:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-007","seq":95,"timestamp":"2026-12-02T21:15:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":98,"timestamp":"2026-12-02T21:16:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":99,"timestamp":"2026-12-02T21:16:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-016","seq":103,"timestamp":"2026-12-02T21:17:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 12 detik"}
+{"device_id":"TRK-001","seq":105,"timestamp":"2026-12-02T21:17:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 70 detik"}
+{"device_id":"TRK-004","seq":106,"timestamp":"2026-12-02T21:17:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 30 detik"}
+{"device_id":"TRK-001","seq":108,"timestamp":"2026-12-02T21:17:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-010","seq":110,"timestamp":"2026-12-02T21:18:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 68 detik"}
+{"device_id":"TRK-020","seq":110,"timestamp":"2026-12-02T21:18:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-008","seq":111,"timestamp":"2026-12-02T21:18:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 68 detik"}
+{"device_id":"TRK-001","seq":114,"timestamp":"2026-12-02T21:18:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-002","seq":115,"timestamp":"2026-12-02T21:19:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 53 detik"}
+{"device_id":"TRK-010","seq":118,"timestamp":"2026-12-02T21:19:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-002","seq":119,"timestamp":"2026-12-02T21:19:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":121,"timestamp":"2026-12-02T21:20:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-003","seq":122,"timestamp":"2026-12-02T21:20:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 5 detik"}
+{"device_id":"TRK-005","seq":123,"timestamp":"2026-12-02T21:20:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 43 detik"}
+{"device_id":"TRK-016","seq":126,"timestamp":"2026-12-02T21:20:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 59 detik"}
+{"device_id":"TRK-016","seq":127,"timestamp":"2026-12-02T21:21:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":128,"timestamp":"2026-12-02T21:21:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 68 detik"}
+{"device_id":"TRK-012","seq":129,"timestamp":"2026-12-02T21:21:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 43 detik"}
+{"device_id":"TRK-001","seq":131,"timestamp":"2026-12-02T21:21:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-008","seq":131,"timestamp":"2026-12-02T21:21:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-014","seq":132,"timestamp":"2026-12-02T21:21:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":133,"timestamp":"2026-12-02T21:22:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-011","seq":134,"timestamp":"2026-12-02T21:22:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 39 detik"}
+{"device_id":"TRK-014","seq":134,"timestamp":"2026-12-02T21:22:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 88 detik"}
+{"device_id":"TRK-011","seq":135,"timestamp":"2026-12-02T21:22:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-009","seq":136,"timestamp":"2026-12-02T21:22:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 56 detik"}
+{"device_id":"TRK-007","seq":139,"timestamp":"2026-12-02T21:23:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-002","seq":143,"timestamp":"2026-12-02T21:23:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-009","seq":148,"timestamp":"2026-12-02T21:24:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":148,"timestamp":"2026-12-02T21:24:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-001","seq":151,"timestamp":"2026-12-02T21:25:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 46 detik"}
+{"device_id":"TRK-008","seq":155,"timestamp":"2026-12-02T21:25:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 59 detik"}
+{"device_id":"TRK-005","seq":160,"timestamp":"2026-12-02T21:26:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-017","seq":161,"timestamp":"2026-12-02T21:26:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 52 detik"}
+{"device_id":"TRK-006","seq":162,"timestamp":"2026-12-02T21:26:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-002","seq":165,"timestamp":"2026-12-02T21:27:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-010","seq":168,"timestamp":"2026-12-02T21:27:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-003","seq":171,"timestamp":"2026-12-02T21:28:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":171,"timestamp":"2026-12-02T21:28:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-008","seq":174,"timestamp":"2026-12-02T21:28:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 34 detik"}
+{"device_id":"TRK-010","seq":179,"timestamp":"2026-12-02T21:29:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-001","seq":182,"timestamp":"2026-12-02T21:30:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-016","seq":183,"timestamp":"2026-12-02T21:30:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-006","seq":184,"timestamp":"2026-12-02T21:30:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-011","seq":185,"timestamp":"2026-12-02T21:30:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 33 detik"}
+{"device_id":"TRK-020","seq":189,"timestamp":"2026-12-02T21:31:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-002","seq":191,"timestamp":"2026-12-02T21:31:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":194,"timestamp":"2026-12-02T21:32:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-007","seq":194,"timestamp":"2026-12-02T21:32:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 16 detik"}
+{"device_id":"TRK-015","seq":196,"timestamp":"2026-12-02T21:32:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 53 detik"}
+{"device_id":"TRK-019","seq":196,"timestamp":"2026-12-02T21:32:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-007","seq":197,"timestamp":"2026-12-02T21:32:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 82 detik"}
+{"device_id":"TRK-001","seq":198,"timestamp":"2026-12-02T21:32:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 48 detik"}
+{"device_id":"TRK-007","seq":200,"timestamp":"2026-12-02T21:33:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 70 detik"}
+{"device_id":"TRK-005","seq":202,"timestamp":"2026-12-02T21:33:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 68 detik"}
+{"device_id":"TRK-006","seq":203,"timestamp":"2026-12-02T21:33:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-012","seq":205,"timestamp":"2026-12-02T21:34:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-005","seq":211,"timestamp":"2026-12-02T21:35:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-003","seq":212,"timestamp":"2026-12-02T21:35:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-006","seq":217,"timestamp":"2026-12-02T21:36:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 46 detik"}
+{"device_id":"TRK-004","seq":218,"timestamp":"2026-12-02T21:36:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-012","seq":219,"timestamp":"2026-12-02T21:36:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 34 detik"}
+{"device_id":"TRK-001","seq":220,"timestamp":"2026-12-02T21:36:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 71 detik"}
+{"device_id":"TRK-014","seq":220,"timestamp":"2026-12-02T21:36:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-002","seq":222,"timestamp":"2026-12-02T21:36:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-004","seq":222,"timestamp":"2026-12-02T21:36:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 83 detik"}
+{"device_id":"TRK-015","seq":222,"timestamp":"2026-12-02T21:36:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-005","seq":225,"timestamp":"2026-12-02T21:37:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 69 detik"}
+{"device_id":"TRK-009","seq":229,"timestamp":"2026-12-02T21:38:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":229,"timestamp":"2026-12-02T21:38:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-007","seq":230,"timestamp":"2026-12-02T21:38:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 34 detik"}
+{"device_id":"TRK-011","seq":231,"timestamp":"2026-12-02T21:38:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 67 detik"}
+{"device_id":"TRK-002","seq":234,"timestamp":"2026-12-02T21:38:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":236,"timestamp":"2026-12-02T21:39:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-010","seq":237,"timestamp":"2026-12-02T21:39:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-008","seq":238,"timestamp":"2026-12-02T21:39:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-007","seq":244,"timestamp":"2026-12-02T21:40:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-016","seq":246,"timestamp":"2026-12-02T21:40:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-018","seq":246,"timestamp":"2026-12-02T21:40:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-005","seq":248,"timestamp":"2026-12-02T21:41:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-012","seq":253,"timestamp":"2026-12-02T21:42:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":255,"timestamp":"2026-12-02T21:42:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-014","seq":255,"timestamp":"2026-12-02T21:42:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-007","seq":257,"timestamp":"2026-12-02T21:42:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-016","seq":257,"timestamp":"2026-12-02T21:42:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 43 detik"}
+{"device_id":"TRK-012","seq":259,"timestamp":"2026-12-02T21:43:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-020","seq":261,"timestamp":"2026-12-02T21:43:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 22 detik"}
+{"device_id":"TRK-011","seq":263,"timestamp":"2026-12-02T21:43:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-009","seq":264,"timestamp":"2026-12-02T21:43:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-014","seq":264,"timestamp":"2026-12-02T21:43:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-002","seq":265,"timestamp":"2026-12-02T21:44:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-010","seq":266,"timestamp":"2026-12-02T21:44:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-012","seq":266,"timestamp":"2026-12-02T21:44:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-017","seq":270,"timestamp":"2026-12-02T21:44:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 83 detik"}
+{"device_id":"TRK-003","seq":272,"timestamp":"2026-12-02T21:45:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-006","seq":272,"timestamp":"2026-12-02T21:45:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 8 detik"}
+{"device_id":"TRK-014","seq":272,"timestamp":"2026-12-02T21:45:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-017","seq":278,"timestamp":"2026-12-02T21:46:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 87 detik"}
+{"device_id":"TRK-002","seq":281,"timestamp":"2026-12-02T21:46:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-015","seq":281,"timestamp":"2026-12-02T21:46:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-012","seq":288,"timestamp":"2026-12-02T21:47:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-016","seq":289,"timestamp":"2026-12-02T21:48:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-012","seq":290,"timestamp":"2026-12-02T21:48:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 85 detik"}
+{"device_id":"TRK-014","seq":290,"timestamp":"2026-12-02T21:48:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-006","seq":292,"timestamp":"2026-12-02T21:48:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-019","seq":293,"timestamp":"2026-12-02T21:48:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 53 detik"}
+{"device_id":"TRK-003","seq":297,"timestamp":"2026-12-02T21:49:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":298,"timestamp":"2026-12-02T21:49:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-015","seq":298,"timestamp":"2026-12-02T21:49:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 81 detik"}
+{"device_id":"TRK-018","seq":298,"timestamp":"2026-12-02T21:49:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":302,"timestamp":"2026-12-02T21:50:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":310,"timestamp":"2026-12-02T21:51:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 21 detik"}
+{"device_id":"TRK-007","seq":310,"timestamp":"2026-12-02T21:51:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-010","seq":313,"timestamp":"2026-12-02T21:52:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-014","seq":315,"timestamp":"2026-12-02T21:52:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-001","seq":317,"timestamp":"2026-12-02T21:52:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-018","seq":320,"timestamp":"2026-12-02T21:53:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-018","seq":321,"timestamp":"2026-12-02T21:53:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-008","seq":322,"timestamp":"2026-12-02T21:53:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-005","seq":324,"timestamp":"2026-12-02T21:53:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 23 detik"}
+{"device_id":"TRK-006","seq":326,"timestamp":"2026-12-02T21:54:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-004","seq":330,"timestamp":"2026-12-02T21:54:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-019","seq":332,"timestamp":"2026-12-02T21:55:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-008","seq":333,"timestamp":"2026-12-02T21:55:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-009","seq":337,"timestamp":"2026-12-02T21:56:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 66 detik"}
+{"device_id":"TRK-012","seq":337,"timestamp":"2026-12-02T21:56:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-010","seq":338,"timestamp":"2026-12-02T21:56:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-004","seq":341,"timestamp":"2026-12-02T21:56:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-007","seq":341,"timestamp":"2026-12-02T21:56:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":341,"timestamp":"2026-12-02T21:56:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-020","seq":342,"timestamp":"2026-12-02T21:56:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 44 detik"}
+{"device_id":"TRK-011","seq":345,"timestamp":"2026-12-02T21:57:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":348,"timestamp":"2026-12-02T21:57:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-004","seq":348,"timestamp":"2026-12-02T21:57:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 42 detik"}
+{"device_id":"TRK-007","seq":348,"timestamp":"2026-12-02T21:57:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-011","seq":356,"timestamp":"2026-12-02T21:59:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 87 detik"}
+{"device_id":"TRK-018","seq":356,"timestamp":"2026-12-02T21:59:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 32 detik"}
+{"device_id":"TRK-018","seq":359,"timestamp":"2026-12-02T21:59:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-007","seq":361,"timestamp":"2026-12-02T22:00:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-017","seq":361,"timestamp":"2026-12-02T22:00:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 33 detik"}
+{"device_id":"TRK-008","seq":362,"timestamp":"2026-12-02T22:00:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-019","seq":363,"timestamp":"2026-12-02T22:00:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-013","seq":364,"timestamp":"2026-12-02T22:00:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-020","seq":364,"timestamp":"2026-12-02T22:00:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-006","seq":367,"timestamp":"2026-12-02T22:01:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 34 detik"}
+{"device_id":"TRK-007","seq":367,"timestamp":"2026-12-02T22:01:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-006","seq":369,"timestamp":"2026-12-02T22:01:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 68 detik"}
+{"device_id":"TRK-008","seq":372,"timestamp":"2026-12-02T22:01:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-016","seq":372,"timestamp":"2026-12-02T22:01:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-013","seq":375,"timestamp":"2026-12-02T22:02:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-002","seq":386,"timestamp":"2026-12-02T22:04:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 72 detik"}
+{"device_id":"TRK-014","seq":389,"timestamp":"2026-12-02T22:04:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-020","seq":389,"timestamp":"2026-12-02T22:04:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-010","seq":391,"timestamp":"2026-12-02T22:05:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 16 detik"}
+{"device_id":"TRK-002","seq":392,"timestamp":"2026-12-02T22:05:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-018","seq":393,"timestamp":"2026-12-02T22:05:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-004","seq":395,"timestamp":"2026-12-02T22:05:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":399,"timestamp":"2026-12-02T22:06:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 75 detik"}
+{"device_id":"TRK-003","seq":404,"timestamp":"2026-12-02T22:07:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-005","seq":404,"timestamp":"2026-12-02T22:07:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-007","seq":407,"timestamp":"2026-12-02T22:07:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 7 detik"}
+{"device_id":"TRK-010","seq":409,"timestamp":"2026-12-02T22:08:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 15 detik"}
+{"device_id":"TRK-006","seq":414,"timestamp":"2026-12-02T22:08:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-014","seq":416,"timestamp":"2026-12-02T22:09:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-015","seq":422,"timestamp":"2026-12-02T22:10:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-019","seq":423,"timestamp":"2026-12-02T22:10:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-006","seq":425,"timestamp":"2026-12-02T22:10:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-015","seq":426,"timestamp":"2026-12-02T22:10:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-017","seq":426,"timestamp":"2026-12-02T22:10:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-006","seq":427,"timestamp":"2026-12-02T22:11:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-012","seq":427,"timestamp":"2026-12-02T22:11:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 20 detik"}
+{"device_id":"TRK-020","seq":428,"timestamp":"2026-12-02T22:11:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-011","seq":429,"timestamp":"2026-12-02T22:11:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-015","seq":434,"timestamp":"2026-12-02T22:12:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-005","seq":438,"timestamp":"2026-12-02T22:12:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":438,"timestamp":"2026-12-02T22:12:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-001","seq":440,"timestamp":"2026-12-02T22:13:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 65 detik"}
+{"device_id":"TRK-008","seq":441,"timestamp":"2026-12-02T22:13:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 63 detik"}
+{"device_id":"TRK-011","seq":441,"timestamp":"2026-12-02T22:13:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-019","seq":446,"timestamp":"2026-12-02T22:14:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-020","seq":446,"timestamp":"2026-12-02T22:14:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-008","seq":447,"timestamp":"2026-12-02T22:14:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-005","seq":448,"timestamp":"2026-12-02T22:14:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 25 detik"}
+{"device_id":"TRK-004","seq":449,"timestamp":"2026-12-02T22:14:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-018","seq":449,"timestamp":"2026-12-02T22:14:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 50 detik"}
+{"device_id":"TRK-013","seq":454,"timestamp":"2026-12-02T22:15:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 69 detik"}
+{"device_id":"TRK-006","seq":455,"timestamp":"2026-12-02T22:15:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 46 detik"}
+{"device_id":"TRK-017","seq":455,"timestamp":"2026-12-02T22:15:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 41 detik"}
+{"device_id":"TRK-008","seq":457,"timestamp":"2026-12-02T22:16:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":458,"timestamp":"2026-12-02T22:16:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-012","seq":458,"timestamp":"2026-12-02T22:16:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 58 detik"}
+{"device_id":"TRK-013","seq":461,"timestamp":"2026-12-02T22:16:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 38 detik"}
+{"device_id":"TRK-018","seq":464,"timestamp":"2026-12-02T22:17:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-003","seq":465,"timestamp":"2026-12-02T22:17:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-014","seq":465,"timestamp":"2026-12-02T22:17:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 89 detik"}
+{"device_id":"TRK-019","seq":468,"timestamp":"2026-12-02T22:17:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-009","seq":471,"timestamp":"2026-12-02T22:18:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 75 detik"}
+{"device_id":"TRK-013","seq":471,"timestamp":"2026-12-02T22:18:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-005","seq":472,"timestamp":"2026-12-02T22:18:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 27 detik"}
+{"device_id":"TRK-011","seq":472,"timestamp":"2026-12-02T22:18:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":473,"timestamp":"2026-12-02T22:18:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 17 detik"}
+{"device_id":"TRK-018","seq":473,"timestamp":"2026-12-02T22:18:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-019","seq":474,"timestamp":"2026-12-02T22:18:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 89 detik"}
+{"device_id":"TRK-014","seq":476,"timestamp":"2026-12-02T22:19:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 7 detik"}
+{"device_id":"TRK-009","seq":477,"timestamp":"2026-12-02T22:19:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-011","seq":479,"timestamp":"2026-12-02T22:19:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-007","seq":481,"timestamp":"2026-12-02T22:20:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-017","seq":482,"timestamp":"2026-12-02T22:20:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 16 detik"}
+{"device_id":"TRK-013","seq":483,"timestamp":"2026-12-02T22:20:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-011","seq":486,"timestamp":"2026-12-02T22:20:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-011","seq":488,"timestamp":"2026-12-02T22:21:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-010","seq":491,"timestamp":"2026-12-02T22:21:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-015","seq":494,"timestamp":"2026-12-02T22:22:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 53 detik"}
+{"device_id":"TRK-010","seq":495,"timestamp":"2026-12-02T22:22:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-018","seq":500,"timestamp":"2026-12-02T22:23:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 49 detik"}
+{"device_id":"TRK-009","seq":502,"timestamp":"2026-12-02T22:23:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-012","seq":502,"timestamp":"2026-12-02T22:23:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 15 detik"}
+{"device_id":"TRK-006","seq":507,"timestamp":"2026-12-02T22:24:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-006","seq":509,"timestamp":"2026-12-02T22:24:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 86 detik"}
+{"device_id":"TRK-008","seq":511,"timestamp":"2026-12-02T22:25:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 66 detik"}
+{"device_id":"TRK-012","seq":511,"timestamp":"2026-12-02T22:25:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 56 detik"}
+{"device_id":"TRK-010","seq":513,"timestamp":"2026-12-02T22:25:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-014","seq":514,"timestamp":"2026-12-02T22:25:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 72 detik"}
+{"device_id":"TRK-020","seq":517,"timestamp":"2026-12-02T22:26:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-002","seq":518,"timestamp":"2026-12-02T22:26:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 57 detik"}
+{"device_id":"TRK-015","seq":518,"timestamp":"2026-12-02T22:26:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-017","seq":520,"timestamp":"2026-12-02T22:26:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":522,"timestamp":"2026-12-02T22:26:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 85 detik"}
+{"device_id":"TRK-006","seq":522,"timestamp":"2026-12-02T22:26:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 24 detik"}
+{"device_id":"TRK-011","seq":523,"timestamp":"2026-12-02T22:27:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-005","seq":525,"timestamp":"2026-12-02T22:27:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-017","seq":525,"timestamp":"2026-12-02T22:27:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-004","seq":526,"timestamp":"2026-12-02T22:27:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-011","seq":526,"timestamp":"2026-12-02T22:27:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":531,"timestamp":"2026-12-02T22:28:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 20 detik"}
+{"device_id":"TRK-002","seq":532,"timestamp":"2026-12-02T22:28:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 24 detik"}
+{"device_id":"TRK-016","seq":532,"timestamp":"2026-12-02T22:28:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":536,"timestamp":"2026-12-02T22:29:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 75 detik"}
+{"device_id":"TRK-017","seq":536,"timestamp":"2026-12-02T22:29:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-004","seq":540,"timestamp":"2026-12-02T22:29:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-009","seq":542,"timestamp":"2026-12-02T22:30:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 14 detik"}
+{"device_id":"TRK-013","seq":543,"timestamp":"2026-12-02T22:30:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 33 detik"}
+{"device_id":"TRK-006","seq":544,"timestamp":"2026-12-02T22:30:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 76 detik"}
+{"device_id":"TRK-003","seq":545,"timestamp":"2026-12-02T22:30:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-002","seq":546,"timestamp":"2026-12-02T22:30:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-010","seq":546,"timestamp":"2026-12-02T22:30:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 15 detik"}
+{"device_id":"TRK-018","seq":552,"timestamp":"2026-12-02T22:31:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-002","seq":555,"timestamp":"2026-12-02T22:32:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":558,"timestamp":"2026-12-02T22:32:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 15 detik"}
+{"device_id":"TRK-005","seq":558,"timestamp":"2026-12-02T22:32:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 16 detik"}
+{"device_id":"TRK-012","seq":558,"timestamp":"2026-12-02T22:32:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-019","seq":558,"timestamp":"2026-12-02T22:32:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-001","seq":560,"timestamp":"2026-12-02T22:33:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-002","seq":560,"timestamp":"2026-12-02T22:33:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-006","seq":560,"timestamp":"2026-12-02T22:33:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 72 detik"}
+{"device_id":"TRK-010","seq":560,"timestamp":"2026-12-02T22:33:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 81 detik"}
+{"device_id":"TRK-002","seq":561,"timestamp":"2026-12-02T22:33:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 14 detik"}
+{"device_id":"TRK-005","seq":564,"timestamp":"2026-12-02T22:33:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-017","seq":564,"timestamp":"2026-12-02T22:33:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-014","seq":565,"timestamp":"2026-12-02T22:34:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 88 detik"}
+{"device_id":"TRK-020","seq":565,"timestamp":"2026-12-02T22:34:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 54 detik"}
+{"device_id":"TRK-008","seq":569,"timestamp":"2026-12-02T22:34:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-017","seq":569,"timestamp":"2026-12-02T22:34:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 24 detik"}
+{"device_id":"TRK-008","seq":570,"timestamp":"2026-12-02T22:34:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 18 detik"}
+{"device_id":"TRK-007","seq":571,"timestamp":"2026-12-02T22:35:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 54 detik"}
+{"device_id":"TRK-014","seq":572,"timestamp":"2026-12-02T22:35:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 50 detik"}
+{"device_id":"TRK-007","seq":573,"timestamp":"2026-12-02T22:35:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-004","seq":575,"timestamp":"2026-12-02T22:35:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":579,"timestamp":"2026-12-02T22:36:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-001","seq":580,"timestamp":"2026-12-02T22:36:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-014","seq":581,"timestamp":"2026-12-02T22:36:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-020","seq":581,"timestamp":"2026-12-02T22:36:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 36 detik"}
+{"device_id":"TRK-014","seq":582,"timestamp":"2026-12-02T22:36:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-012","seq":585,"timestamp":"2026-12-02T22:37:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 68 detik"}
+{"device_id":"TRK-013","seq":590,"timestamp":"2026-12-02T22:38:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-019","seq":590,"timestamp":"2026-12-02T22:38:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-002","seq":592,"timestamp":"2026-12-02T22:38:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 73 detik"}
+{"device_id":"TRK-003","seq":592,"timestamp":"2026-12-02T22:38:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":592,"timestamp":"2026-12-02T22:38:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 75 detik"}
+{"device_id":"TRK-009","seq":596,"timestamp":"2026-12-02T22:39:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-012","seq":596,"timestamp":"2026-12-02T22:39:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-006","seq":598,"timestamp":"2026-12-02T22:39:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-007","seq":602,"timestamp":"2026-12-02T22:40:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-006","seq":603,"timestamp":"2026-12-02T22:40:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 86 detik"}
+{"device_id":"TRK-002","seq":604,"timestamp":"2026-12-02T22:40:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-002","seq":606,"timestamp":"2026-12-02T22:40:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-019","seq":606,"timestamp":"2026-12-02T22:40:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 46 detik"}
+{"device_id":"TRK-012","seq":607,"timestamp":"2026-12-02T22:41:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-016","seq":607,"timestamp":"2026-12-02T22:41:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-018","seq":607,"timestamp":"2026-12-02T22:41:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 38 detik"}
+{"device_id":"TRK-017","seq":609,"timestamp":"2026-12-02T22:41:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 79 detik"}
+{"device_id":"TRK-008","seq":612,"timestamp":"2026-12-02T22:41:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":614,"timestamp":"2026-12-02T22:42:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 9 detik"}
+{"device_id":"TRK-020","seq":615,"timestamp":"2026-12-02T22:42:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-004","seq":616,"timestamp":"2026-12-02T22:42:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-003","seq":620,"timestamp":"2026-12-02T22:43:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-017","seq":621,"timestamp":"2026-12-02T22:43:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 16 detik"}
+{"device_id":"TRK-017","seq":622,"timestamp":"2026-12-02T22:43:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-011","seq":626,"timestamp":"2026-12-02T22:44:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-018","seq":626,"timestamp":"2026-12-02T22:44:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":628,"timestamp":"2026-12-02T22:44:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-014","seq":628,"timestamp":"2026-12-02T22:44:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":629,"timestamp":"2026-12-02T22:44:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 6 detik"}
+{"device_id":"TRK-011","seq":629,"timestamp":"2026-12-02T22:44:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 54 detik"}
+{"device_id":"TRK-009","seq":631,"timestamp":"2026-12-02T22:45:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 53 detik"}
+{"device_id":"TRK-012","seq":632,"timestamp":"2026-12-02T22:45:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-018","seq":632,"timestamp":"2026-12-02T22:45:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-001","seq":635,"timestamp":"2026-12-02T22:45:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 51 detik"}
+{"device_id":"TRK-009","seq":635,"timestamp":"2026-12-02T22:45:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-015","seq":635,"timestamp":"2026-12-02T22:45:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-016","seq":635,"timestamp":"2026-12-02T22:45:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-005","seq":636,"timestamp":"2026-12-02T22:45:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-012","seq":636,"timestamp":"2026-12-02T22:45:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 43 detik"}
+{"device_id":"TRK-019","seq":636,"timestamp":"2026-12-02T22:45:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 85 detik"}
+{"device_id":"TRK-008","seq":639,"timestamp":"2026-12-02T22:46:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":640,"timestamp":"2026-12-02T22:46:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-001","seq":642,"timestamp":"2026-12-02T22:46:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 72 detik"}
+{"device_id":"TRK-016","seq":645,"timestamp":"2026-12-02T22:47:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-014","seq":646,"timestamp":"2026-12-02T22:47:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 37 detik"}
+{"device_id":"TRK-017","seq":646,"timestamp":"2026-12-02T22:47:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 51 detik"}
+{"device_id":"TRK-002","seq":647,"timestamp":"2026-12-02T22:47:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 6 detik"}
+{"device_id":"TRK-018","seq":652,"timestamp":"2026-12-02T22:48:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-011","seq":653,"timestamp":"2026-12-02T22:48:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 78 detik"}
+{"device_id":"TRK-003","seq":655,"timestamp":"2026-12-02T22:49:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":656,"timestamp":"2026-12-02T22:49:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-006","seq":657,"timestamp":"2026-12-02T22:49:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-020","seq":658,"timestamp":"2026-12-02T22:49:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-008","seq":659,"timestamp":"2026-12-02T22:49:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-016","seq":659,"timestamp":"2026-12-02T22:49:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 74 detik"}
+{"device_id":"TRK-010","seq":660,"timestamp":"2026-12-02T22:49:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-012","seq":661,"timestamp":"2026-12-02T22:50:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 69 detik"}
+{"device_id":"TRK-001","seq":665,"timestamp":"2026-12-02T22:50:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-017","seq":665,"timestamp":"2026-12-02T22:50:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-018","seq":672,"timestamp":"2026-12-02T22:51:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-003","seq":677,"timestamp":"2026-12-02T22:52:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-011","seq":679,"timestamp":"2026-12-02T22:53:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-013","seq":680,"timestamp":"2026-12-02T22:53:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-019","seq":685,"timestamp":"2026-12-02T22:54:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-018","seq":692,"timestamp":"2026-12-02T22:55:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-008","seq":694,"timestamp":"2026-12-02T22:55:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-006","seq":695,"timestamp":"2026-12-02T22:55:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 44 detik"}
+{"device_id":"TRK-018","seq":703,"timestamp":"2026-12-02T22:57:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-004","seq":704,"timestamp":"2026-12-02T22:57:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-009","seq":704,"timestamp":"2026-12-02T22:57:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-012","seq":705,"timestamp":"2026-12-02T22:57:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-015","seq":705,"timestamp":"2026-12-02T22:57:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":709,"timestamp":"2026-12-02T22:58:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-007","seq":713,"timestamp":"2026-12-02T22:58:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-004","seq":716,"timestamp":"2026-12-02T22:59:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-011","seq":716,"timestamp":"2026-12-02T22:59:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-006","seq":717,"timestamp":"2026-12-02T22:59:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":718,"timestamp":"2026-12-02T22:59:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":719,"timestamp":"2026-12-02T22:59:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-007","seq":721,"timestamp":"2026-12-02T23:00:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 8 detik"}
+{"device_id":"TRK-005","seq":723,"timestamp":"2026-12-02T23:00:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-017","seq":723,"timestamp":"2026-12-02T23:00:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-006","seq":724,"timestamp":"2026-12-02T23:00:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-010","seq":728,"timestamp":"2026-12-02T23:01:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-015","seq":729,"timestamp":"2026-12-02T23:01:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 68 detik"}
+{"device_id":"TRK-003","seq":730,"timestamp":"2026-12-02T23:01:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-014","seq":734,"timestamp":"2026-12-02T23:02:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-020","seq":734,"timestamp":"2026-12-02T23:02:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":735,"timestamp":"2026-12-02T23:02:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-010","seq":739,"timestamp":"2026-12-02T23:03:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 65 detik"}
+{"device_id":"TRK-020","seq":739,"timestamp":"2026-12-02T23:03:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":740,"timestamp":"2026-12-02T23:03:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 75 detik"}
+{"device_id":"TRK-015","seq":746,"timestamp":"2026-12-02T23:04:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 74 detik"}
+{"device_id":"TRK-003","seq":747,"timestamp":"2026-12-02T23:04:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 11 detik"}
+{"device_id":"TRK-002","seq":749,"timestamp":"2026-12-02T23:04:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 50 detik"}
+{"device_id":"TRK-018","seq":749,"timestamp":"2026-12-02T23:04:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-004","seq":750,"timestamp":"2026-12-02T23:04:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-020","seq":753,"timestamp":"2026-12-02T23:05:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-004","seq":754,"timestamp":"2026-12-02T23:05:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-017","seq":754,"timestamp":"2026-12-02T23:05:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-002","seq":756,"timestamp":"2026-12-02T23:05:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-010","seq":756,"timestamp":"2026-12-02T23:05:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-014","seq":756,"timestamp":"2026-12-02T23:05:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 23 detik"}
+{"device_id":"TRK-002","seq":759,"timestamp":"2026-12-02T23:06:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 66 detik"}
+{"device_id":"TRK-007","seq":762,"timestamp":"2026-12-02T23:06:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 82 detik"}
+{"device_id":"TRK-001","seq":763,"timestamp":"2026-12-02T23:07:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 78 detik"}
+{"device_id":"TRK-011","seq":763,"timestamp":"2026-12-02T23:07:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-002","seq":766,"timestamp":"2026-12-02T23:07:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-012","seq":766,"timestamp":"2026-12-02T23:07:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-020","seq":766,"timestamp":"2026-12-02T23:07:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-009","seq":769,"timestamp":"2026-12-02T23:08:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-019","seq":772,"timestamp":"2026-12-02T23:08:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-009","seq":773,"timestamp":"2026-12-02T23:08:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-011","seq":774,"timestamp":"2026-12-02T23:08:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-006","seq":776,"timestamp":"2026-12-02T23:09:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-020","seq":776,"timestamp":"2026-12-02T23:09:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-020","seq":777,"timestamp":"2026-12-02T23:09:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-005","seq":782,"timestamp":"2026-12-02T23:10:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-011","seq":782,"timestamp":"2026-12-02T23:10:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-016","seq":784,"timestamp":"2026-12-02T23:10:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-017","seq":784,"timestamp":"2026-12-02T23:10:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 17 detik"}
+{"device_id":"TRK-006","seq":785,"timestamp":"2026-12-02T23:10:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 32 detik"}
+{"device_id":"TRK-010","seq":785,"timestamp":"2026-12-02T23:10:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-009","seq":786,"timestamp":"2026-12-02T23:10:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-014","seq":786,"timestamp":"2026-12-02T23:10:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-017","seq":789,"timestamp":"2026-12-02T23:11:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-014","seq":790,"timestamp":"2026-12-02T23:11:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 54 detik"}
+{"device_id":"TRK-020","seq":790,"timestamp":"2026-12-02T23:11:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-005","seq":791,"timestamp":"2026-12-02T23:11:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-012","seq":792,"timestamp":"2026-12-02T23:11:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":794,"timestamp":"2026-12-02T23:12:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-002","seq":795,"timestamp":"2026-12-02T23:12:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-004","seq":799,"timestamp":"2026-12-02T23:13:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-020","seq":800,"timestamp":"2026-12-02T23:13:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 85 detik"}
+{"device_id":"TRK-005","seq":801,"timestamp":"2026-12-02T23:13:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 52 detik"}
+{"device_id":"TRK-005","seq":803,"timestamp":"2026-12-02T23:13:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-001","seq":806,"timestamp":"2026-12-02T23:14:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-009","seq":809,"timestamp":"2026-12-02T23:14:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":811,"timestamp":"2026-12-02T23:15:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-015","seq":813,"timestamp":"2026-12-02T23:15:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 61 detik"}
+{"device_id":"TRK-003","seq":815,"timestamp":"2026-12-02T23:15:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 18 detik"}
+{"device_id":"TRK-004","seq":815,"timestamp":"2026-12-02T23:15:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-010","seq":815,"timestamp":"2026-12-02T23:15:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-012","seq":820,"timestamp":"2026-12-02T23:16:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":820,"timestamp":"2026-12-02T23:16:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 51 detik"}
+{"device_id":"TRK-008","seq":821,"timestamp":"2026-12-02T23:16:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-013","seq":821,"timestamp":"2026-12-02T23:16:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":828,"timestamp":"2026-12-02T23:17:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 48 detik"}
+{"device_id":"TRK-008","seq":830,"timestamp":"2026-12-02T23:18:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":832,"timestamp":"2026-12-02T23:18:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-015","seq":833,"timestamp":"2026-12-02T23:18:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":836,"timestamp":"2026-12-02T23:19:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":838,"timestamp":"2026-12-02T23:19:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":839,"timestamp":"2026-12-02T23:19:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-013","seq":839,"timestamp":"2026-12-02T23:19:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 66 detik"}
+{"device_id":"TRK-004","seq":840,"timestamp":"2026-12-02T23:19:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-013","seq":843,"timestamp":"2026-12-02T23:20:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 27 detik"}
+{"device_id":"TRK-005","seq":845,"timestamp":"2026-12-02T23:20:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-007","seq":845,"timestamp":"2026-12-02T23:20:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-016","seq":847,"timestamp":"2026-12-02T23:21:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-015","seq":848,"timestamp":"2026-12-02T23:21:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-011","seq":849,"timestamp":"2026-12-02T23:21:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-011","seq":851,"timestamp":"2026-12-02T23:21:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 44 detik"}
+{"device_id":"TRK-009","seq":856,"timestamp":"2026-12-02T23:22:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-008","seq":858,"timestamp":"2026-12-02T23:22:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 66 detik"}
+{"device_id":"TRK-005","seq":859,"timestamp":"2026-12-02T23:23:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-007","seq":860,"timestamp":"2026-12-02T23:23:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-014","seq":860,"timestamp":"2026-12-02T23:23:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":861,"timestamp":"2026-12-02T23:23:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 41 detik"}
+{"device_id":"TRK-012","seq":862,"timestamp":"2026-12-02T23:23:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 77 detik"}
+{"device_id":"TRK-014","seq":866,"timestamp":"2026-12-02T23:24:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-020","seq":870,"timestamp":"2026-12-02T23:24:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":871,"timestamp":"2026-12-02T23:25:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 65 detik"}
+{"device_id":"TRK-013","seq":871,"timestamp":"2026-12-02T23:25:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-002","seq":872,"timestamp":"2026-12-02T23:25:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-004","seq":872,"timestamp":"2026-12-02T23:25:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-003","seq":873,"timestamp":"2026-12-02T23:25:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-015","seq":874,"timestamp":"2026-12-02T23:25:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-014","seq":876,"timestamp":"2026-12-02T23:25:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-019","seq":876,"timestamp":"2026-12-02T23:25:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-009","seq":877,"timestamp":"2026-12-02T23:26:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-019","seq":877,"timestamp":"2026-12-02T23:26:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-008","seq":878,"timestamp":"2026-12-02T23:26:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 59 detik"}
+{"device_id":"TRK-006","seq":879,"timestamp":"2026-12-02T23:26:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":879,"timestamp":"2026-12-02T23:26:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-014","seq":879,"timestamp":"2026-12-02T23:26:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 76 detik"}
+{"device_id":"TRK-017","seq":879,"timestamp":"2026-12-02T23:26:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 46 detik"}
+{"device_id":"TRK-004","seq":880,"timestamp":"2026-12-02T23:26:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-014","seq":880,"timestamp":"2026-12-02T23:26:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 41 detik"}
+{"device_id":"TRK-009","seq":882,"timestamp":"2026-12-02T23:26:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-015","seq":883,"timestamp":"2026-12-02T23:27:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-015","seq":884,"timestamp":"2026-12-02T23:27:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 41 detik"}
+{"device_id":"TRK-017","seq":885,"timestamp":"2026-12-02T23:27:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":889,"timestamp":"2026-12-02T23:28:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-007","seq":889,"timestamp":"2026-12-02T23:28:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 68 detik"}
+{"device_id":"TRK-013","seq":892,"timestamp":"2026-12-02T23:28:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-002","seq":897,"timestamp":"2026-12-02T23:29:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 6 detik"}
+{"device_id":"TRK-004","seq":901,"timestamp":"2026-12-02T23:30:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-011","seq":901,"timestamp":"2026-12-02T23:30:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-016","seq":902,"timestamp":"2026-12-02T23:30:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 46 detik"}
+{"device_id":"TRK-018","seq":903,"timestamp":"2026-12-02T23:30:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-002","seq":906,"timestamp":"2026-12-02T23:30:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 34 detik"}
+{"device_id":"TRK-008","seq":907,"timestamp":"2026-12-02T23:31:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 51 detik"}
+{"device_id":"TRK-012","seq":907,"timestamp":"2026-12-02T23:31:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 25 detik"}
+{"device_id":"TRK-011","seq":909,"timestamp":"2026-12-02T23:31:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 6 detik"}
+{"device_id":"TRK-003","seq":910,"timestamp":"2026-12-02T23:31:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-001","seq":911,"timestamp":"2026-12-02T23:31:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-007","seq":911,"timestamp":"2026-12-02T23:31:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-020","seq":915,"timestamp":"2026-12-02T23:32:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-010","seq":916,"timestamp":"2026-12-02T23:32:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-011","seq":917,"timestamp":"2026-12-02T23:32:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-018","seq":917,"timestamp":"2026-12-02T23:32:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 10 detik"}
+{"device_id":"TRK-002","seq":920,"timestamp":"2026-12-02T23:33:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-016","seq":925,"timestamp":"2026-12-02T23:34:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 74 detik"}
+{"device_id":"TRK-008","seq":928,"timestamp":"2026-12-02T23:34:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":929,"timestamp":"2026-12-02T23:34:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 33 detik"}
+{"device_id":"TRK-014","seq":930,"timestamp":"2026-12-02T23:34:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-004","seq":931,"timestamp":"2026-12-02T23:35:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-018","seq":935,"timestamp":"2026-12-02T23:35:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-005","seq":938,"timestamp":"2026-12-02T23:36:10Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-011","seq":938,"timestamp":"2026-12-02T23:36:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-006","seq":939,"timestamp":"2026-12-02T23:36:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-008","seq":942,"timestamp":"2026-12-02T23:36:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-006","seq":945,"timestamp":"2026-12-02T23:37:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 64 detik"}
+{"device_id":"TRK-011","seq":946,"timestamp":"2026-12-02T23:37:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-015","seq":950,"timestamp":"2026-12-02T23:38:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":951,"timestamp":"2026-12-02T23:38:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":951,"timestamp":"2026-12-02T23:38:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-002","seq":957,"timestamp":"2026-12-02T23:39:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":961,"timestamp":"2026-12-02T23:40:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 57 detik"}
+{"device_id":"TRK-020","seq":961,"timestamp":"2026-12-02T23:40:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-013","seq":963,"timestamp":"2026-12-02T23:40:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 33 detik"}
+{"device_id":"TRK-011","seq":964,"timestamp":"2026-12-02T23:40:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-001","seq":967,"timestamp":"2026-12-02T23:41:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-002","seq":967,"timestamp":"2026-12-02T23:41:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 68 detik"}
+{"device_id":"TRK-008","seq":969,"timestamp":"2026-12-02T23:41:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-002","seq":970,"timestamp":"2026-12-02T23:41:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-008","seq":970,"timestamp":"2026-12-02T23:41:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-018","seq":973,"timestamp":"2026-12-02T23:42:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-019","seq":974,"timestamp":"2026-12-02T23:42:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-008","seq":975,"timestamp":"2026-12-02T23:42:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-015","seq":978,"timestamp":"2026-12-02T23:42:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-019","seq":978,"timestamp":"2026-12-02T23:42:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-014","seq":981,"timestamp":"2026-12-02T23:43:20Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-007","seq":984,"timestamp":"2026-12-02T23:43:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-017","seq":984,"timestamp":"2026-12-02T23:43:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 59 detik"}
+{"device_id":"TRK-017","seq":985,"timestamp":"2026-12-02T23:44:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-006","seq":987,"timestamp":"2026-12-02T23:44:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-010","seq":988,"timestamp":"2026-12-02T23:44:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-019","seq":988,"timestamp":"2026-12-02T23:44:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-018","seq":992,"timestamp":"2026-12-02T23:45:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 90 detik"}
+{"device_id":"TRK-002","seq":995,"timestamp":"2026-12-02T23:45:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-002","seq":997,"timestamp":"2026-12-02T23:46:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 52 detik"}
+{"device_id":"TRK-013","seq":997,"timestamp":"2026-12-02T23:46:00Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-003","seq":1000,"timestamp":"2026-12-02T23:46:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 29 detik"}
+{"device_id":"TRK-008","seq":1001,"timestamp":"2026-12-02T23:46:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 59 detik"}
+{"device_id":"TRK-013","seq":1003,"timestamp":"2026-12-02T23:47:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-015","seq":1003,"timestamp":"2026-12-02T23:47:00Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-014","seq":1006,"timestamp":"2026-12-02T23:47:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-004","seq":1007,"timestamp":"2026-12-02T23:47:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":1007,"timestamp":"2026-12-02T23:47:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-014","seq":1007,"timestamp":"2026-12-02T23:47:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 41 detik"}
+{"device_id":"TRK-011","seq":1008,"timestamp":"2026-12-02T23:47:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 72 detik"}
+{"device_id":"TRK-007","seq":1009,"timestamp":"2026-12-02T23:48:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 67 detik"}
+{"device_id":"TRK-012","seq":1011,"timestamp":"2026-12-02T23:48:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-001","seq":1012,"timestamp":"2026-12-02T23:48:30Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-018","seq":1013,"timestamp":"2026-12-02T23:48:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-005","seq":1014,"timestamp":"2026-12-02T23:48:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 71 detik"}
+{"device_id":"TRK-010","seq":1014,"timestamp":"2026-12-02T23:48:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-005","seq":1017,"timestamp":"2026-12-02T23:49:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 41 detik"}
+{"device_id":"TRK-011","seq":1017,"timestamp":"2026-12-02T23:49:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-003","seq":1020,"timestamp":"2026-12-02T23:49:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-011","seq":1020,"timestamp":"2026-12-02T23:49:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-002","seq":1022,"timestamp":"2026-12-02T23:50:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 63 detik"}
+{"device_id":"TRK-005","seq":1022,"timestamp":"2026-12-02T23:50:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-009","seq":1022,"timestamp":"2026-12-02T23:50:10Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-004","seq":1025,"timestamp":"2026-12-02T23:50:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-002","seq":1026,"timestamp":"2026-12-02T23:50:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 70 detik"}
+{"device_id":"TRK-012","seq":1027,"timestamp":"2026-12-02T23:51:00Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 75 detik"}
+{"device_id":"TRK-011","seq":1030,"timestamp":"2026-12-02T23:51:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 49 detik"}
+{"device_id":"TRK-005","seq":1031,"timestamp":"2026-12-02T23:51:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 25 detik"}
+{"device_id":"TRK-019","seq":1032,"timestamp":"2026-12-02T23:51:50Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-001","seq":1033,"timestamp":"2026-12-02T23:52:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-019","seq":1035,"timestamp":"2026-12-02T23:52:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-006","seq":1036,"timestamp":"2026-12-02T23:52:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 12 detik"}
+{"device_id":"TRK-008","seq":1038,"timestamp":"2026-12-02T23:52:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-013","seq":1038,"timestamp":"2026-12-02T23:52:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-008","seq":1040,"timestamp":"2026-12-02T23:53:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 36 detik"}
+{"device_id":"TRK-012","seq":1043,"timestamp":"2026-12-02T23:53:40Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-015","seq":1043,"timestamp":"2026-12-02T23:53:40Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-019","seq":1044,"timestamp":"2026-12-02T23:53:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-014","seq":1046,"timestamp":"2026-12-02T23:54:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 42 detik"}
+{"device_id":"TRK-005","seq":1048,"timestamp":"2026-12-02T23:54:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 48 detik"}
+{"device_id":"TRK-009","seq":1051,"timestamp":"2026-12-02T23:55:00Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-018","seq":1052,"timestamp":"2026-12-02T23:55:10Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-017","seq":1053,"timestamp":"2026-12-02T23:55:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-020","seq":1053,"timestamp":"2026-12-02T23:55:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 90 detik"}
+{"device_id":"TRK-006","seq":1056,"timestamp":"2026-12-02T23:55:50Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-012","seq":1056,"timestamp":"2026-12-02T23:55:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-020","seq":1056,"timestamp":"2026-12-02T23:55:50Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 50 detik"}
+{"device_id":"TRK-018","seq":1059,"timestamp":"2026-12-02T23:56:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-018","seq":1060,"timestamp":"2026-12-02T23:56:30Z","dirty_type":"NULL_COORD","detail":"Koordinat latitude dibuat null"}
+{"device_id":"TRK-002","seq":1065,"timestamp":"2026-12-02T23:57:20Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 55 detik"}
+{"device_id":"TRK-010","seq":1065,"timestamp":"2026-12-02T23:57:20Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-010","seq":1066,"timestamp":"2026-12-02T23:57:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 32 detik"}
+{"device_id":"TRK-011","seq":1066,"timestamp":"2026-12-02T23:57:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":1067,"timestamp":"2026-12-02T23:57:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 77 detik"}
+{"device_id":"TRK-017","seq":1067,"timestamp":"2026-12-02T23:57:40Z","dirty_type":"GPS_JUMP","detail":"Koordinat digeser agar kecepatan implisit > 200 km/jam"}
+{"device_id":"TRK-010","seq":1070,"timestamp":"2026-12-02T23:58:10Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 53 detik"}
+{"device_id":"TRK-004","seq":1073,"timestamp":"2026-12-02T23:58:40Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 28 detik"}
+{"device_id":"TRK-006","seq":1074,"timestamp":"2026-12-02T23:58:50Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-012","seq":1077,"timestamp":"2026-12-02T23:59:20Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}
+{"device_id":"TRK-007","seq":1078,"timestamp":"2026-12-02T23:59:30Z","dirty_type":"LATE_MESSAGE","detail":"Ditunda 75 detik"}
+{"device_id":"TRK-020","seq":1078,"timestamp":"2026-12-02T23:59:30Z","dirty_type":"DUPLICATE","detail":"Pesan dasar ditandai untuk digandakan"}

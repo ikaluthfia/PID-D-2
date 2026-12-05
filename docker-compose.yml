@@ -114,6 +114,9 @@ services:
       NULL_COORD_PCT: "${NULL_COORD_PCT:-0.5}"
       DUPLICATE_PCT: "${DUPLICATE_PCT:-1}"
       LATE_MESSAGE_PCT: "${LATE_MESSAGE_PCT:-1}"
+      FUEL_DROP_MIN_PCT: "${FUEL_DROP_MIN_PCT:-12}"
+      FUEL_DROP_MAX_PCT: "${FUEL_DROP_MAX_PCT:-25}"
+      FUEL_DROP_INTERVAL_MIN: "${FUEL_DROP_INTERVAL_MIN:-12}"
     volumes:
       - ./data/runtime:/data
     depends_on:

@@ -4,3 +4,9 @@ dirty_percentages:
   NULL_COORD: 0.5
   DUPLICATE: 1.0
   LATE_MESSAGE: 1.0
+fuel_drop:
+  sample_events_per_3h: 1
+  min_drop_pct: 12.0
+  max_drop_pct: 25.0
+  duration_min: 5
+  realtime_interval_min: 12

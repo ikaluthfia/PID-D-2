@@ -192,11 +192,11 @@ KONTRAK.md, README.md, laporan.md, refleksi/
 3. **Uji dari nol** (`docker compose up` di mesin bersih). Target 2-3 Desember.
 
 ## 13. Persetujuan
-- [ ] Anggota 1: _(nama)_
-- [ ] Anggota 2: _(nama)_
-- [ ] Anggota 3: _(nama)_
+- [ ] Anggota 1: _Ika Luthfiamuda Aryanti_245150301111026
+- [ ] Anggota 2: _Raden Amardyena Muhammad_245150307111013
+- [ ] Anggota 3: _Siti Nur Azzahra Sabilla_245150307111037
 
-Tanggal disepakati: _(isi)_
+Tanggal disepakati: _5 November 2026_
 
 ## 14. Riwayat perubahan
 | Tanggal | Perubahan | Disetujui oleh |

@@ -19,6 +19,12 @@ OUTPUT_DIR = ROOT / "data" / "sample"
 DIRTY_TYPES = ("GPS_JUMP", "NULL_COORD", "DUPLICATE", "LATE_MESSAGE")
 EVENT_TYPES = ("HARSH_BRAKING", "HARSH_ACCEL", "OVERSPEED")
 TRUCK_COUNT = 20
+DEFAULT_DIRTY_PERCENTAGES = {
+    "GPS_JUMP": 0.5,
+    "NULL_COORD": 0.5,
+    "DUPLICATE": 1.0,
+    "LATE_MESSAGE": 1.0,
+}
 
 
 def load_config() -> dict[str, Any]:
@@ -95,6 +101,39 @@ class RoutePath:
 def rounded_count(total: int, percentage: float) -> int:
     """Membulatkan jumlah sisipan ke bilangan terdekat."""
     return int(total * percentage / 100 + 0.5)
+
+
+def choose_dirty_type(
+    rng: random.Random, percentages: dict[str, float]
+) -> str | None:
+    """Memilih satu jenis data kotor berdasarkan persentase kumulatif."""
+    total_percentage = sum(float(percentages[item]) for item in DIRTY_TYPES)
+    if not 0 <= total_percentage <= 100:
+        raise ValueError("Jumlah persentase data kotor harus berada pada 0..100.")
+    draw = rng.random() * 100
+    boundary = 0.0
+    for dirty_type in DIRTY_TYPES:
+        boundary += float(percentages[dirty_type])
+        if draw < boundary:
+            return dirty_type
+    return None
+
+
+def apply_dirty_type(
+    message: dict[str, Any], dirty_type: str
+) -> dict[str, Any]:
+    """Membuat salinan pesan dengan perubahan koordinat untuk data kotor."""
+    if dirty_type not in DIRTY_TYPES:
+        raise ValueError(f"Jenis data kotor tidak dikenal: {dirty_type}")
+    result = {**message, "data": message["data"].copy()}
+    if dirty_type == "GPS_JUMP":
+        longitude = result["data"]["lon"]
+        result["data"]["lon"] = round(
+            longitude + 0.6 if longitude <= 112.3 else longitude - 0.6, 6
+        )
+    elif dirty_type == "NULL_COORD":
+        result["data"]["lat"] = None
+    return result
 
 
 def timestamp_text(value: datetime) -> str:
@@ -338,11 +377,8 @@ def generate_dataset(
                     )
 
                 dirty_type = dirty_targets.get(index)
-                if dirty_type == "GPS_JUMP":
-                    lon = message["data"]["lon"]
-                    message["data"]["lon"] = round(lon + 0.6 if lon <= 112.3 else lon - 0.6, 6)
-                elif dirty_type == "NULL_COORD":
-                    message["data"]["lat"] = None
+                if dirty_type in ("GPS_JUMP", "NULL_COORD"):
+                    message = apply_dirty_type(message, dirty_type)
                 elif dirty_type == "LATE_MESSAGE":
                     delay = rng.randint(5, 90)
                     heapq.heappush(

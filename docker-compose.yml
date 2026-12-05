@@ -71,7 +71,7 @@ services:
   mongodb:
     image: mongo:7
     ports:
-      - "27017:27017"
+      - "27018:27017"
     volumes:
       - mongodb_data:/data/db
     restart: unless-stopped
@@ -100,6 +100,88 @@ services:
       timeout: 5s
       retries: 12
       start_period: 30s
+
+  simulator:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: ["python", "-m", "src.simulator.realtime"]
+    environment:
+      MQTT_HOST: mosquitto
+      MQTT_PORT: "1883"
+      SIMULATOR_SEED: "${SIMULATOR_SEED:-42}"
+      GPS_JUMP_PCT: "${GPS_JUMP_PCT:-0.5}"
+      NULL_COORD_PCT: "${NULL_COORD_PCT:-0.5}"
+      DUPLICATE_PCT: "${DUPLICATE_PCT:-1}"
+      LATE_MESSAGE_PCT: "${LATE_MESSAGE_PCT:-1}"
+    volumes:
+      - ./data/runtime:/data
+    depends_on:
+      mosquitto:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import socket; socket.create_connection(('mosquitto', 1883), timeout=2).close()"
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+  bridge:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: ["python", "-m", "src.bridge.mqtt_to_kafka"]
+    environment:
+      MQTT_HOST: mosquitto
+      MQTT_PORT: "1883"
+      KAFKA_BOOTSTRAP: kafka:9092
+    depends_on:
+      mosquitto:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+      kafka-init:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import socket; socket.create_connection(('kafka', 9092), timeout=2).close()"
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+  mongo-writer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: ["python", "-m", "src.bridge.kafka_to_mongo"]
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+      MONGO_URI: mongodb://mongodb:27017
+    depends_on:
+      kafka:
+        condition: service_healthy
+      kafka-init:
+        condition: service_healthy
+      mongodb:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import socket; socket.create_connection(('mongodb', 27017), timeout=2).close()"
+      interval: 15s
+      timeout: 5s
+      retries: 3
 
 volumes:
   kafka_data:

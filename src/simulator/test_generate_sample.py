@@ -5,10 +5,15 @@ from datetime import datetime, timezone
 
 from generate_sample import (
     RoutePath,
+    apply_dirty_type,
+    choose_dirty_type,
     choose_dirty_targets,
     choose_event_targets,
+    create_message,
     haversine_km,
     inject_event,
+    load_routes,
+    make_trucks,
     rounded_count,
     timestamp_text,
 )
@@ -54,3 +59,50 @@ def test_event_injection_and_timestamp_uses_utc() -> None:
 
     assert message["data"]["accel_ms2"] < -3.5
     assert timestamp_text(datetime(2026, 12, 3, tzinfo=timezone.utc)) == "2026-12-03T00:00:00Z"
+
+
+def test_realtime_message_and_dirty_choice_are_seeded() -> None:
+    """Pesan real-time memakai skema yang sama dan pilihan kotor berulang."""
+    rng = random.Random(42)
+    truck = make_trucks(load_routes(), rng)[0]
+    message = create_message(
+        truck,
+        1,
+        datetime(2026, 12, 3, tzinfo=timezone.utc),
+        1,
+        rng,
+        None,
+        {},
+    )
+    percentages = {
+        "GPS_JUMP": 0.5,
+        "NULL_COORD": 0.5,
+        "DUPLICATE": 1.0,
+        "LATE_MESSAGE": 1.0,
+    }
+    first_rng = random.Random(7)
+    second_rng = random.Random(7)
+    selections = [choose_dirty_type(first_rng, percentages) for _ in range(1000)]
+    repeated = [choose_dirty_type(second_rng, percentages) for _ in range(1000)]
+
+    assert message["device_id"].startswith("TRK-")
+    assert message["seq"] == 1
+    assert message["data"]["status"] in {"DRIVING", "STOPPED", "REFUEL"}
+    assert selections == repeated
+    assert 0 < sum(selection is not None for selection in selections) < 1000
+
+
+def test_dirty_message_transformation_does_not_change_source() -> None:
+    """Penyisipan GPS jump dan koordinat null tidak mengubah pesan asal."""
+    original = {
+        "device_id": "TRK-001",
+        "seq": 1,
+        "data": {"lat": -6.9, "lon": 107.6},
+    }
+
+    jumped = apply_dirty_type(original, "GPS_JUMP")
+    null_coordinate = apply_dirty_type(original, "NULL_COORD")
+
+    assert jumped["data"]["lon"] != original["data"]["lon"]
+    assert null_coordinate["data"]["lat"] is None
+    assert original["data"] == {"lat": -6.9, "lon": 107.6}

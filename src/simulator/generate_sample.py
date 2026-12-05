@@ -1,0 +1,430 @@
+"""Membuat data contoh telematika armada truk logistik."""
+
+from __future__ import annotations
+
+import heapq
+import json
+import math
+import random
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any
+
+import yaml
+
+
+ROOT = Path(__file__).resolve().parents[2]
+SIMULATOR_DIR = Path(__file__).resolve().parent
+OUTPUT_DIR = ROOT / "data" / "sample"
+DIRTY_TYPES = ("GPS_JUMP", "NULL_COORD", "DUPLICATE", "LATE_MESSAGE")
+EVENT_TYPES = ("HARSH_BRAKING", "HARSH_ACCEL", "OVERSPEED")
+TRUCK_COUNT = 20
+
+
+def load_config() -> dict[str, Any]:
+    """Membaca seed dan persentase data kotor dari config.yaml."""
+    with (SIMULATOR_DIR / "config.yaml").open(encoding="utf-8") as file:
+        config = yaml.safe_load(file)
+    if not isinstance(config, dict):
+        raise ValueError("config.yaml harus berisi mapping YAML.")
+    percentages = config.get("dirty_percentages")
+    if not isinstance(percentages, dict):
+        raise ValueError("config.yaml harus memiliki dirty_percentages.")
+    for dirty_type in DIRTY_TYPES:
+        value = percentages.get(dirty_type)
+        if not isinstance(value, (int, float)) or not 0 <= value <= 100:
+            raise ValueError(f"Persentase {dirty_type} harus berada pada 0..100.")
+    return config
+
+
+def load_routes() -> list[dict[str, Any]]:
+    """Membaca dan memvalidasi daftar rute."""
+    with (SIMULATOR_DIR / "routes.json").open(encoding="utf-8") as file:
+        routes = json.load(file)
+    if not isinstance(routes, list) or len(routes) < 3:
+        raise ValueError("routes.json harus memuat sedikitnya tiga rute.")
+    for route in routes:
+        waypoints = route.get("waypoints", [])
+        if not 20 <= len(waypoints) <= 50:
+            raise ValueError(f"Rute {route.get('route_id')} harus memiliki 20-50 waypoint.")
+    return routes
+
+
+def haversine_km(point_a: tuple[float, float], point_b: tuple[float, float]) -> float:
+    """Menghitung jarak dua koordinat dalam kilometer."""
+    lat_a, lon_a = map(math.radians, point_a)
+    lat_b, lon_b = map(math.radians, point_b)
+    delta_lat = lat_b - lat_a
+    delta_lon = lon_b - lon_a
+    value = (
+        math.sin(delta_lat / 2) ** 2
+        + math.cos(lat_a) * math.cos(lat_b) * math.sin(delta_lon / 2) ** 2
+    )
+    return 6371.0 * 2 * math.asin(math.sqrt(value))
+
+
+class RoutePath:
+    """Jalur rute dengan interpolasi linear berdasarkan jarak waypoint."""
+
+    def __init__(self, waypoints: list[list[float]]) -> None:
+        self.points = [(float(lat), float(lon)) for lat, lon in waypoints]
+        self.segment_lengths = [
+            haversine_km(self.points[index], self.points[index + 1])
+            for index in range(len(self.points) - 1)
+        ]
+        self.total_km = sum(self.segment_lengths)
+
+    def position(self, distance_km: float) -> tuple[float, float]:
+        """Mengembalikan koordinat pada jarak rute tertentu."""
+        remaining = distance_km % (2 * self.total_km)
+        if remaining > self.total_km:
+            remaining = 2 * self.total_km - remaining
+        for index, segment_km in enumerate(self.segment_lengths):
+            if remaining <= segment_km:
+                ratio = remaining / segment_km if segment_km else 0.0
+                start = self.points[index]
+                end = self.points[index + 1]
+                return (
+                    start[0] + (end[0] - start[0]) * ratio,
+                    start[1] + (end[1] - start[1]) * ratio,
+                )
+            remaining -= segment_km
+        return self.points[-1]
+
+
+def rounded_count(total: int, percentage: float) -> int:
+    """Membulatkan jumlah sisipan ke bilangan terdekat."""
+    return int(total * percentage / 100 + 0.5)
+
+
+def timestamp_text(value: datetime) -> str:
+    """Mengubah waktu UTC menjadi format ISO 8601 berakhiran Z."""
+    return value.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
+def make_trucks(routes: list[dict[str, Any]], rng: random.Random) -> list[dict[str, Any]]:
+    """Membuat armada dengan plat, tangki, rute, dan posisi awal yang unik/acak."""
+    route_paths = [RoutePath(route["waypoints"]) for route in routes]
+    trucks = []
+    for index in range(TRUCK_COUNT):
+        route_index = rng.randrange(len(routes))
+        route_path = route_paths[route_index]
+        trucks.append(
+            {
+                "device_id": f"TRK-{index + 1:03d}",
+                "vehicle_id": f"B {9001 + index} KX",
+                "tank_capacity_l": rng.randint(200, 400),
+                "fuel_l": rng.uniform(120, 280),
+                "route_path": route_path,
+                "distance_km": rng.uniform(0, route_path.total_km),
+                "route_index": route_index,
+            }
+        )
+        trucks[-1]["fuel_l"] = min(
+            trucks[-1]["fuel_l"], float(trucks[-1]["tank_capacity_l"])
+        )
+    return trucks
+
+
+def choose_event_targets(
+    total: int, rng: random.Random, include_fuel_drop: bool
+) -> tuple[dict[int, str], dict[int, tuple[int, float]]]:
+    """Memilih indeks pesan untuk event lalu menetapkan rentang FUEL_DROP."""
+    event_targets: dict[int, str] = {}
+    fuel_windows: dict[int, tuple[int, float]] = {}
+    reserved: set[int] = set()
+    if include_fuel_drop:
+        steps = total // TRUCK_COUNT
+        starts = rng.sample(range(max(1, steps - 31)), 3)
+        for event_number, start_step in enumerate(starts):
+            truck_index = (event_number * 7 + 2) % TRUCK_COUNT
+            start_index = start_step * TRUCK_COUNT + truck_index
+            event_index = (start_step + 30) * TRUCK_COUNT + truck_index
+            event_targets[event_index] = "FUEL_DROP"
+            for offset in range(31):
+                index = (start_step + offset) * TRUCK_COUNT + truck_index
+                fuel_windows[index] = (offset, 0.12)
+                reserved.add(index)
+
+    if not include_fuel_drop:
+        available = [index for index in range(TRUCK_COUNT, total) if index not in reserved]
+        for event_type, count in (
+            ("HARSH_BRAKING", 40),
+            ("HARSH_ACCEL", 30),
+            ("OVERSPEED", 40),
+        ):
+            selected = rng.sample(available, count)
+            selected_set = set(selected)
+            available = [index for index in available if index not in selected_set]
+            for index in selected:
+                event_targets[index] = event_type
+    return event_targets, fuel_windows
+
+
+def choose_dirty_targets(
+    total: int,
+    percentages: dict[str, float],
+    rng: random.Random,
+    reserved: set[int],
+) -> dict[int, str]:
+    """Memilih pesan dasar untuk setiap jenis sisipan data kotor."""
+    targets: dict[int, str] = {}
+    available = [index for index in range(total) if index not in reserved]
+    for dirty_type in DIRTY_TYPES:
+        candidates = available
+        if dirty_type == "GPS_JUMP":
+            candidates = [index for index in available if index >= TRUCK_COUNT]
+        if dirty_type == "LATE_MESSAGE":
+            candidates = [
+                index for index in candidates if index < total - TRUCK_COUNT
+            ]
+        count = rounded_count(total, float(percentages[dirty_type]))
+        if count > len(candidates):
+            raise ValueError(f"Tidak cukup pesan untuk menyisipkan {dirty_type}.")
+        selected = rng.sample(candidates, count)
+        selected_set = set(selected)
+        for index in selected:
+            targets[index] = dirty_type
+        available = [index for index in available if index not in selected_set]
+    return targets
+
+
+def create_message(
+    truck: dict[str, Any],
+    seq: int,
+    timestamp: datetime,
+    step_seconds: int,
+    rng: random.Random,
+    fuel_window: tuple[int, float] | None,
+    fuel_window_start: dict[str, float],
+) -> dict[str, Any]:
+    """Membuat satu pesan telematika dan memperbarui keadaan truk."""
+    if fuel_window is not None:
+        offset, drop_fraction = fuel_window
+        if offset == 0:
+            fuel_window_start[truck["device_id"]] = truck["fuel_l"]
+        start_fuel = fuel_window_start[truck["device_id"]]
+        speed = 0.5
+        status = "STOPPED"
+        accel = rng.uniform(-0.2, 0.2)
+        truck["fuel_l"] = start_fuel * (1 - drop_fraction * offset / 30)
+    else:
+        status_roll = rng.random()
+        if status_roll < 0.04:
+            status = "STOPPED"
+            speed = 0.0
+        elif status_roll < 0.0405:
+            status = "REFUEL"
+            speed = 0.0
+            truck["fuel_l"] = min(
+                float(truck["tank_capacity_l"]),
+                truck["fuel_l"] + step_seconds * 0.1,
+            )
+        else:
+            status = "DRIVING"
+            speed = rng.uniform(20.0, 88.0)
+        accel = rng.uniform(-3.0, 2.5)
+        if status == "DRIVING":
+            distance = speed * step_seconds / 3600
+            truck["distance_km"] += distance
+            truck["fuel_l"] = max(0.0, truck["fuel_l"] - distance * 0.3)
+
+    lat, lon = truck["route_path"].position(truck["distance_km"])
+    data = {
+        "lat": round(lat, 6),
+        "lon": round(lon, 6),
+        "speed_kmh": round(speed, 2),
+        "fuel_l": round(truck["fuel_l"], 2),
+        "fuel_pct": round(truck["fuel_l"] / truck["tank_capacity_l"] * 100, 2),
+        "engine_temp_c": round(rng.uniform(80.0, 100.0), 1),
+        "rpm": int(round(750 + speed * 24)) if status == "DRIVING" else 750,
+        "accel_ms2": round(accel, 2),
+        "status": status,
+    }
+    return {
+        "device_id": truck["device_id"],
+        "device_type": "telematics",
+        "vehicle_id": truck["vehicle_id"],
+        "timestamp": timestamp_text(timestamp),
+        "seq": seq,
+        "data": data,
+    }
+
+
+def inject_event(message: dict[str, Any], event_type: str) -> dict[str, Any]:
+    """Menerapkan nilai event sengaja pada pesan."""
+    data = message["data"]
+    if event_type == "HARSH_BRAKING":
+        data["accel_ms2"] = -4.5
+        data["speed_kmh"] = 65.0
+    elif event_type == "HARSH_ACCEL":
+        data["accel_ms2"] = 3.8
+        data["speed_kmh"] = 55.0
+    elif event_type == "OVERSPEED":
+        data["speed_kmh"] = 96.0
+    return message
+
+
+def write_jsonl(file: Any, value: dict[str, Any]) -> None:
+    """Menulis satu objek JSON sebagai satu baris."""
+    file.write(json.dumps(value, separators=(",", ":"), ensure_ascii=False) + "\n")
+
+
+def generate_dataset(
+    name: str,
+    start: datetime,
+    end: datetime,
+    step_seconds: int,
+    config: dict[str, Any],
+    routes: list[dict[str, Any]],
+    seed_offset: int,
+    include_fuel_drop: bool = False,
+) -> None:
+    """Menghasilkan pesan, truth log, dan metadata untuk satu rentang waktu."""
+    rng = random.Random(int(config.get("seed", 42)) + seed_offset)
+    steps = int((end - start).total_seconds() // step_seconds)
+    total = steps * TRUCK_COUNT
+    trucks = make_trucks(routes, rng)
+    event_targets, fuel_windows = choose_event_targets(total, rng, include_fuel_drop)
+    dirty_targets = choose_dirty_targets(
+        total,
+        config["dirty_percentages"],
+        rng,
+        set(event_targets) | set(fuel_windows),
+    )
+    sequence = [0] * TRUCK_COUNT
+    fuel_window_start: dict[str, float] = {}
+    late_queue: list[tuple[datetime, int, dict[str, Any]]] = []
+    dirty_counts = {dirty_type: 0 for dirty_type in DIRTY_TYPES}
+    event_counts = {event_type: 0 for event_type in (*EVENT_TYPES, "FUEL_DROP")}
+    message_count = 0
+    truth_path = OUTPUT_DIR / f"{name}_truth_log.jsonl"
+    events_path = OUTPUT_DIR / f"{name}_events_truth.jsonl"
+    data_path = OUTPUT_DIR / f"{name}.jsonl"
+
+    with (
+        data_path.open("w", encoding="utf-8", newline="\n") as data_file,
+        truth_path.open("w", encoding="utf-8", newline="\n") as truth_file,
+        events_path.open("w", encoding="utf-8", newline="\n") as events_file,
+    ):
+        for step in range(steps):
+            timestamp = start + timedelta(seconds=step * step_seconds)
+            for truck_index, truck in enumerate(trucks):
+                index = step * TRUCK_COUNT + truck_index
+                sequence[truck_index] += 1
+                message = create_message(
+                    truck,
+                    sequence[truck_index],
+                    timestamp,
+                    step_seconds,
+                    rng,
+                    fuel_windows.get(index),
+                    fuel_window_start,
+                )
+                event_type = event_targets.get(index)
+                if event_type and event_type != "FUEL_DROP":
+                    inject_event(message, event_type)
+                if event_type:
+                    event_counts[event_type] += 1
+                    write_jsonl(
+                        events_file,
+                        {
+                            "device_id": message["device_id"],
+                            "seq": message["seq"],
+                            "timestamp": message["timestamp"],
+                            "event_type": event_type,
+                            "detail": message["data"].copy(),
+                        },
+                    )
+
+                dirty_type = dirty_targets.get(index)
+                if dirty_type == "GPS_JUMP":
+                    lon = message["data"]["lon"]
+                    message["data"]["lon"] = round(lon + 0.6 if lon <= 112.3 else lon - 0.6, 6)
+                elif dirty_type == "NULL_COORD":
+                    message["data"]["lat"] = None
+                elif dirty_type == "LATE_MESSAGE":
+                    delay = rng.randint(5, 90)
+                    heapq.heappush(
+                        late_queue,
+                        (timestamp + timedelta(seconds=delay), index, message),
+                    )
+                if dirty_type:
+                    dirty_counts[dirty_type] += 1
+                    write_jsonl(
+                        truth_file,
+                        {
+                            "device_id": message["device_id"],
+                            "seq": message["seq"],
+                            "timestamp": message["timestamp"],
+                            "dirty_type": dirty_type,
+                            "detail": (
+                                f"Ditunda {delay} detik"
+                                if dirty_type == "LATE_MESSAGE"
+                                else "Koordinat digeser agar kecepatan implisit > 200 km/jam"
+                                if dirty_type == "GPS_JUMP"
+                                else "Koordinat latitude dibuat null"
+                                if dirty_type == "NULL_COORD"
+                                else "Pesan dasar ditandai untuk digandakan"
+                            ),
+                        },
+                    )
+                if dirty_type == "LATE_MESSAGE":
+                    continue
+
+                write_jsonl(data_file, message)
+                message_count += 1
+                if dirty_type == "DUPLICATE":
+                    write_jsonl(data_file, message)
+                    message_count += 1
+            while late_queue and late_queue[0][0] <= timestamp:
+                _, _, delayed_message = heapq.heappop(late_queue)
+                write_jsonl(data_file, delayed_message)
+                message_count += 1
+
+        while late_queue:
+            _, _, delayed_message = heapq.heappop(late_queue)
+            write_jsonl(data_file, delayed_message)
+            message_count += 1
+
+    meta = {
+        "dataset": name,
+        "seed": int(config.get("seed", 42)) + seed_offset,
+        "base_message_count": total,
+        "message_count": message_count,
+        "dirty_counts": dirty_counts,
+        "event_counts": event_counts,
+    }
+    with (OUTPUT_DIR / f"{name}_meta.json").open("w", encoding="utf-8") as file:
+        json.dump(meta, file, indent=2, ensure_ascii=False)
+        file.write("\n")
+
+
+def main() -> None:
+    """Membuat dua set data contoh sesuai rentang waktu kontrak."""
+    config = load_config()
+    routes = load_routes()
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    generate_dataset(
+        "week_600s",
+        datetime(2026, 11, 26, tzinfo=timezone.utc),
+        datetime(2026, 12, 3, tzinfo=timezone.utc),
+        600,
+        config,
+        routes,
+        0,
+    )
+    generate_dataset(
+        "last3h_10s",
+        datetime(2026, 12, 2, 21, tzinfo=timezone.utc),
+        datetime(2026, 12, 3, tzinfo=timezone.utc),
+        10,
+        config,
+        routes,
+        1,
+        include_fuel_drop=True,
+    )
+
+
+if __name__ == "__main__":
+    main()

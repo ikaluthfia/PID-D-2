@@ -1,0 +1,18 @@
+{
+  "dataset": "last3h_10s",
+  "seed": 43,
+  "base_message_count": 21600,
+  "message_count": 21816,
+  "dirty_counts": {
+    "GPS_JUMP": 108,
+    "NULL_COORD": 108,
+    "DUPLICATE": 216,
+    "LATE_MESSAGE": 216
+  },
+  "event_counts": {
+    "HARSH_BRAKING": 0,
+    "HARSH_ACCEL": 0,
+    "OVERSPEED": 0,
+    "FUEL_DROP": 3
+  }
+}

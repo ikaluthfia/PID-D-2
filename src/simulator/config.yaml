@@ -1,0 +1,6 @@
+seed: 42
+dirty_percentages:
+  GPS_JUMP: 0.5
+  NULL_COORD: 0.5
+  DUPLICATE: 1.0
+  LATE_MESSAGE: 1.0

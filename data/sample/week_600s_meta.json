@@ -1,0 +1,18 @@
+{
+  "dataset": "week_600s",
+  "seed": 42,
+  "base_message_count": 20160,
+  "message_count": 20362,
+  "dirty_counts": {
+    "GPS_JUMP": 101,
+    "NULL_COORD": 101,
+    "DUPLICATE": 202,
+    "LATE_MESSAGE": 202
+  },
+  "event_counts": {
+    "HARSH_BRAKING": 40,
+    "HARSH_ACCEL": 30,
+    "OVERSPEED": 40,
+    "FUEL_DROP": 0
+  }
+}

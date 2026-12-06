@@ -117,6 +117,8 @@ services:
       FUEL_DROP_MIN_PCT: "${FUEL_DROP_MIN_PCT:-12}"
       FUEL_DROP_MAX_PCT: "${FUEL_DROP_MAX_PCT:-25}"
       FUEL_DROP_INTERVAL_MIN: "${FUEL_DROP_INTERVAL_MIN:-12}"
+      DRIVING_EVENT_INTERVAL_MIN: "${DRIVING_EVENT_INTERVAL_MIN:-3}"
+      DRIVING_EVENT_INTERVAL_MAX: "${DRIVING_EVENT_INTERVAL_MAX:-6}"
     volumes:
       - ./data/runtime:/data
     depends_on:
@@ -186,7 +188,108 @@ services:
       timeout: 5s
       retries: 3
 
+  spark-streaming:
+    build:
+      context: .
+      dockerfile: Dockerfile.spark
+    command:
+      - /opt/spark/bin/spark-submit
+      - --master
+      - local[2]
+      - --driver-memory
+      - 1g
+      - /opt/spark-app/stream_job.py
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+      KAFKA_TOPIC: telematics.raw
+      KAFKA_STARTING_OFFSETS: latest
+      MONGO_URI: mongodb://mongodb:27017
+      HARSH_BRAKING_MS2: "${HARSH_BRAKING_MS2:--3.5}"
+      HARSH_ACCEL_MS2: "${HARSH_ACCEL_MS2:-3.0}"
+      OVERSPEED_KMH: "${OVERSPEED_KMH:-90}"
+      FUEL_DROP_PCT: "${FUEL_DROP_PCT:-10}"
+      FUEL_WINDOW_MIN: "${FUEL_WINDOW_MIN:-5}"
+      STOPPED_SPEED_KMH: "${STOPPED_SPEED_KMH:-2}"
+      LATE_WATERMARK_MIN: "${LATE_WATERMARK_MIN:-2}"
+      SPARK_CHECKPOINT_ROOT: /checkpoints/fleet-stream
+      SPARK_TRIGGER_INTERVAL: 10 seconds
+    volumes:
+      - spark_checkpoints:/checkpoints
+    depends_on:
+      kafka:
+        condition: service_healthy
+      kafka-init:
+        condition: service_healthy
+      mongodb:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python3
+        - -c
+        - "import os,sys; sys.exit(0 if os.path.exists('/tmp/spark-streaming-ready') else 1)"
+      interval: 15s
+      timeout: 5s
+      retries: 8
+      start_period: 60s
+
+  airflow:
+    build:
+      context: .
+      dockerfile: Dockerfile.airflow
+    command: ["bash", "/opt/airflow/dags/airflow_bootstrap.sh"]
+    ports:
+      - "${AIRFLOW_PORT:-8081}:8080"
+    environment:
+      AIRFLOW_ADMIN_USERNAME: "${AIRFLOW_ADMIN_USERNAME:?Set AIRFLOW_ADMIN_USERNAME in .env}"
+      AIRFLOW_ADMIN_PASSWORD: "${AIRFLOW_ADMIN_PASSWORD:?Set AIRFLOW_ADMIN_PASSWORD in .env}"
+      AIRFLOW_ADMIN_EMAIL: "${AIRFLOW_ADMIN_EMAIL:-admin@example.local}"
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+      AIRFLOW__CORE__DAGBAG_IMPORT_TIMEOUT: "120"
+      AIRFLOW__WEBSERVER__WORKERS: "1"
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/data/airflow.db
+      AIRFLOW__SCHEDULER__ENABLE_HEALTH_CHECK: "true"
+      AIRFLOW__SCHEDULER__DAG_FILE_PROCESSOR_TIMEOUT: "180"
+      AIRFLOW__SCHEDULER__PARSING_PROCESSES: "1"
+      AIRFLOW_ETL_DIR: /opt/airflow/data/etl
+      AIRFLOW_DOCS_DIR: /opt/airflow/docs
+      BACKFILL_TRUTH_PATH: /data/runtime/backfill_truth_log.jsonl
+      MONGO_URI: mongodb://mongodb:27017
+      MYSQL_HOST: mysql
+      MYSQL_PORT: "3306"
+      MYSQL_USER: root
+      MYSQL_ROOT_PASSWORD: "${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env}"
+      PYTHONPATH: /opt/airflow
+    volumes:
+      - airflow_data:/opt/airflow/data
+      - ./src/dags:/opt/airflow/dags:ro
+      - ./src:/opt/airflow/src:ro
+      - ./data/runtime:/data/runtime:ro
+      - ./docs:/opt/airflow/docs
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=5).read()"
+      interval: 20s
+      timeout: 10s
+      retries: 10
+      start_period: 180s
+
 volumes:
   kafka_data:
   mongodb_data:
   mysql_data:
+  spark_checkpoints:
+  airflow_data:

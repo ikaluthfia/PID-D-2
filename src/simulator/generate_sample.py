@@ -142,18 +142,20 @@ def start_fuel_drop(
     min_drop_pct: float = 12.0,
     max_drop_pct: float = 25.0,
     duration_seconds: int = 300,
+    stop_padding_seconds: int = 0,
 ) -> dict[str, Any]:
-    """Membuat keadaan fuel drop dengan nilai yang dapat diulang oleh seed."""
+    """Membuat keadaan fuel drop dengan durasi berhenti opsional setelah penurunan."""
     if not 0 < min_drop_pct <= max_drop_pct < 100:
         raise ValueError("Persentase fuel drop harus berada di atas 0 dan di bawah 100.")
-    if duration_seconds <= 0:
-        raise ValueError("Durasi fuel drop harus lebih besar dari 0.")
+    if duration_seconds <= 0 or stop_padding_seconds < 0:
+        raise ValueError("Durasi fuel drop harus positif dan padding tidak negatif.")
     return {
         "device_id": truck["device_id"],
         "start_time": start_time,
         "start_fuel_l": float(truck["fuel_l"]),
         "drop_pct": rng.uniform(min_drop_pct, max_drop_pct),
         "duration_seconds": duration_seconds,
+        "stop_duration_seconds": duration_seconds + stop_padding_seconds,
     }
 
 
@@ -168,7 +170,9 @@ def fuel_drop_fuel_at(state: dict[str, Any], timestamp: datetime) -> float:
 
 def fuel_drop_is_complete(state: dict[str, Any], timestamp: datetime) -> bool:
     """Memeriksa apakah durasi fuel drop sudah selesai."""
-    return (timestamp - state["start_time"]).total_seconds() >= state["duration_seconds"]
+    return (timestamp - state["start_time"]).total_seconds() >= state.get(
+        "stop_duration_seconds", state["duration_seconds"]
+    )
 
 
 def fuel_drop_truth(state: dict[str, Any], end_time: datetime) -> dict[str, Any]:
@@ -370,8 +374,16 @@ def create_message(
     step_seconds: int,
     rng: random.Random,
     fuel_drop: dict[str, Any] | None,
+    force_driving: bool = False,
+    speed_kmh_override: float | None = None,
+    force_status: str | None = None,
 ) -> dict[str, Any]:
     """Membuat satu pesan telematika dan memperbarui keadaan truk."""
+    if force_status not in {None, "DRIVING", "STOPPED", "REFUEL"}:
+        raise ValueError("force_status harus DRIVING, STOPPED, atau REFUEL.")
+    if force_driving and force_status is not None:
+        raise ValueError("force_driving dan force_status tidak boleh dipakai bersama.")
+
     if fuel_drop is not None:
         if fuel_drop["start_fuel_l"] is None:
             fuel_drop["start_fuel_l"] = float(truck["fuel_l"])
@@ -380,11 +392,17 @@ def create_message(
         accel = rng.uniform(-0.2, 0.2)
         truck["fuel_l"] = fuel_drop_fuel_at(fuel_drop, timestamp)
     else:
-        status_roll = rng.random()
-        if status_roll < 0.04:
+        if force_driving or force_status == "DRIVING":
+            status = "DRIVING"
+            speed = (
+                float(speed_kmh_override)
+                if speed_kmh_override is not None
+                else rng.uniform(20.0, 88.0)
+            )
+        elif force_status == "STOPPED":
             status = "STOPPED"
             speed = 0.0
-        elif status_roll < 0.0405:
+        elif force_status == "REFUEL":
             status = "REFUEL"
             speed = 0.0
             truck["fuel_l"] = min(
@@ -392,13 +410,30 @@ def create_message(
                 truck["fuel_l"] + step_seconds * 0.1,
             )
         else:
-            status = "DRIVING"
-            speed = rng.uniform(20.0, 88.0)
-        accel = rng.uniform(-3.0, 2.5)
+            status_roll = rng.random()
+            if status_roll < 0.04:
+                status = "STOPPED"
+                speed = 0.0
+            elif status_roll < 0.0405:
+                status = "REFUEL"
+                speed = 0.0
+                truck["fuel_l"] = min(
+                    float(truck["tank_capacity_l"]),
+                    truck["fuel_l"] + step_seconds * 0.1,
+                )
+            else:
+                status = "DRIVING"
+                speed = rng.uniform(20.0, 88.0)
+        if force_driving and speed_kmh_override is not None:
+            previous_speed = float(truck.get("last_speed_kmh", speed))
+            accel = (speed - previous_speed) / (3.6 * step_seconds)
+        else:
+            accel = rng.uniform(-3.0, 2.5)
         if status == "DRIVING":
             distance = speed * step_seconds / 3600
             truck["distance_km"] += distance
             truck["fuel_l"] = max(0.0, truck["fuel_l"] - distance * 0.3)
+        truck["last_speed_kmh"] = speed
 
     lat, lon = truck["route_path"].position(truck["distance_km"])
     fuel_l = round(truck["fuel_l"], 2)
@@ -423,18 +458,69 @@ def create_message(
     }
 
 
-def inject_event(message: dict[str, Any], event_type: str) -> dict[str, Any]:
+def choose_driving_event(rng: random.Random) -> str:
+    """Memilih satu jenis event mengemudi secara acak."""
+    return rng.choice(EVENT_TYPES)
+
+
+def overspeed_speed_at(
+    start_speed_kmh: float,
+    target_speed_kmh: float,
+    elapsed_seconds: int,
+    ramp_seconds: int = 12,
+    hold_seconds: int = 5,
+) -> float:
+    """Menghitung kecepatan overspeed dengan kenaikan dan penurunan bertahap."""
+    if (
+        not math.isfinite(start_speed_kmh)
+        or not math.isfinite(target_speed_kmh)
+        or not 0 <= start_speed_kmh <= 110
+        or not 92 <= target_speed_kmh <= 110
+        or elapsed_seconds < 0
+        or ramp_seconds <= 0
+        or hold_seconds < 0
+    ):
+        raise ValueError("Parameter overspeed berada di luar rentang yang diizinkan.")
+    if elapsed_seconds < ramp_seconds:
+        ratio = elapsed_seconds / ramp_seconds
+        return start_speed_kmh + (target_speed_kmh - start_speed_kmh) * ratio
+    if elapsed_seconds < ramp_seconds + hold_seconds:
+        return target_speed_kmh
+    ratio = min((elapsed_seconds - ramp_seconds - hold_seconds) / ramp_seconds, 1.0)
+    return target_speed_kmh + (start_speed_kmh - target_speed_kmh) * ratio
+
+
+def inject_event(
+    message: dict[str, Any],
+    event_type: str,
+    rng: random.Random | None = None,
+    speed_kmh: float | None = None,
+) -> dict[str, Any]:
     """Menerapkan nilai event sengaja pada pesan."""
     data = message["data"]
     if event_type == "HARSH_BRAKING":
-        data["accel_ms2"] = -4.5
-        data["speed_kmh"] = 65.0
+        data["accel_ms2"] = round(rng.uniform(-6.0, -3.8), 2) if rng else -4.5
     elif event_type == "HARSH_ACCEL":
-        data["accel_ms2"] = 3.8
-        data["speed_kmh"] = 55.0
+        data["accel_ms2"] = round(rng.uniform(3.2, 5.0), 2) if rng else 3.8
     elif event_type == "OVERSPEED":
-        data["speed_kmh"] = 96.0
+        if speed_kmh is None:
+            speed_kmh = rng.uniform(92.0, 110.0) if rng else 96.0
+        data["speed_kmh"] = round(speed_kmh, 2)
+    else:
+        raise ValueError(f"Jenis event tidak dikenal: {event_type}")
     return message
+
+
+def driving_event_truth(message: dict[str, Any], event_type: str) -> dict[str, Any]:
+    """Membentuk catatan truth untuk event mengemudi real-time."""
+    value_key = "speed_kmh" if event_type == "OVERSPEED" else "accel_ms2"
+    return {
+        "jenis": event_type,
+        "device_id": message["device_id"],
+        "seq": message["seq"],
+        "timestamp": message["timestamp"],
+        "nilai": message["data"][value_key],
+    }
 
 
 def write_jsonl(file: Any, value: dict[str, Any]) -> None:

@@ -1,0 +1,23 @@
+FROM maven:3.9.9-eclipse-temurin-17 AS kafka-dependencies
+
+WORKDIR /build
+COPY src/spark/pom.xml .
+RUN mvn --batch-mode --no-transfer-progress \
+    org.apache.maven.plugins:maven-dependency-plugin:3.8.1:copy-dependencies \
+    -DincludeScope=runtime \
+    -DoutputDirectory=/opt/kafka-jars
+
+FROM apache/spark:3.5.6-python3
+
+USER root
+COPY src/spark/requirements.txt /tmp/spark-requirements.txt
+RUN python3 -m pip install --no-cache-dir -r /tmp/spark-requirements.txt \
+    && rm /tmp/spark-requirements.txt \
+    && mkdir -p /opt/spark-app /checkpoints \
+    && chown -R spark:spark /opt/spark-app /checkpoints
+COPY --from=kafka-dependencies /opt/kafka-jars/ /opt/spark/jars/
+COPY src/spark/stream_job.py src/spark/stream_logic.py /opt/spark-app/
+RUN chown -R spark:spark /opt/spark-app
+
+ENV PYTHONPATH=/opt/spark-app
+USER spark

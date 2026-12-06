@@ -20,15 +20,21 @@ from src.simulator.generate_sample import (
     DIRTY_TYPES,
     apply_dirty_type,
     choose_dirty_type,
+    choose_driving_event,
     create_message,
+    driving_event_truth,
     fuel_drop_is_complete,
     fuel_drop_settings,
     fuel_drop_truth,
+    inject_event,
     load_config,
     load_routes,
     make_trucks,
+    overspeed_speed_at,
     start_fuel_drop,
 )
+
+FUEL_DROP_WINDOW_ALIGNMENT_PADDING_SECONDS = 60
 
 
 def dirty_percentages_from_env(environ: Mapping[str, str]) -> dict[str, float]:
@@ -92,6 +98,23 @@ def realtime_fuel_drop_settings(
     }
 
 
+def realtime_driving_event_settings(environ: Mapping[str, str]) -> dict[str, float]:
+    """Membaca interval event mengemudi dari lingkungan."""
+    try:
+        interval_min = float(environ.get("DRIVING_EVENT_INTERVAL_MIN", "3"))
+        interval_max = float(environ.get("DRIVING_EVENT_INTERVAL_MAX", "6"))
+    except ValueError as error:
+        raise ValueError("Interval event mengemudi harus berupa angka.") from error
+    if (
+        not math.isfinite(interval_min)
+        or not math.isfinite(interval_max)
+        or interval_min <= 0
+        or interval_max < interval_min
+    ):
+        raise ValueError("Rentang interval event harus positif dan berurutan.")
+    return {"interval_min": interval_min, "interval_max": interval_max}
+
+
 def main() -> None:
     """Mengirim pesan semua truk satu kali per detik."""
     import paho.mqtt.client as mqtt
@@ -105,10 +128,17 @@ def main() -> None:
     rng = random.Random(int(os.environ.get("SIMULATOR_SEED", config.get("seed", 42))))
     percentages = dirty_percentages_from_env(os.environ)
     fuel_settings = realtime_fuel_drop_settings(os.environ, config)
+    driving_event_settings = realtime_driving_event_settings(os.environ)
     trucks = make_trucks(routes, rng)
     sequences = [0] * len(trucks)
     step_seconds = 1
     active_fuel_drops: dict[str, dict[str, Any]] = {}
+    active_overspeeds: dict[str, dict[str, Any]] = {}
+    next_driving_event_due = {
+        truck["device_id"]: time.monotonic()
+        + rng.uniform(0, driving_event_settings["interval_max"] * 60)
+        for truck in trucks
+    }
     next_fuel_drop_due = time.monotonic() + rng.uniform(
         fuel_settings["interval_min"] * 0.85,
         fuel_settings["interval_min"] * 1.25,
@@ -187,7 +217,19 @@ def main() -> None:
                     if stop_event.is_set():
                         break
                     sequences[truck_index] += 1
-                    fuel_drop = active_fuel_drops.get(truck["device_id"])
+                    device_id = truck["device_id"]
+                    fuel_drop = active_fuel_drops.get(device_id)
+                    overspeed = active_overspeeds.get(device_id)
+                    speed_override = None
+                    if overspeed is not None:
+                        overspeed["elapsed_seconds"] += step_seconds
+                        speed_override = overspeed_speed_at(
+                            overspeed["start_speed_kmh"],
+                            overspeed["target_speed_kmh"],
+                            overspeed["elapsed_seconds"],
+                            overspeed["ramp_seconds"],
+                            overspeed["hold_seconds"],
+                        )
                     message = create_message(
                         truck,
                         sequences[truck_index],
@@ -195,6 +237,8 @@ def main() -> None:
                         step_seconds,
                         rng,
                         fuel_drop,
+                        force_driving=overspeed is not None,
+                        speed_kmh_override=speed_override,
                     )
                     if (
                         fuel_drop is None
@@ -209,6 +253,7 @@ def main() -> None:
                             fuel_settings["min_drop_pct"],
                             fuel_settings["max_drop_pct"],
                             int(fuel_settings["duration_min"] * 60),
+                            stop_padding_seconds=FUEL_DROP_WINDOW_ALIGNMENT_PADDING_SECONDS,
                         )
                         fuel_drop["start_seq"] = message["seq"]
                         active_fuel_drops[truck["device_id"]] = fuel_drop
@@ -221,11 +266,69 @@ def main() -> None:
                             fuel_drop,
                         )
 
-                    dirty_type = (
-                        None
-                        if fuel_drop is not None
-                        else choose_dirty_type(rng, percentages)
-                    )
+                    dirty_type = None
+                    if overspeed is None and fuel_drop is None:
+                        dirty_type = choose_dirty_type(rng, percentages)
+
+                    if overspeed is not None:
+                        message = inject_event(
+                            message, "OVERSPEED", speed_kmh=speed_override
+                        )
+                        if speed_override is not None and speed_override > 90:
+                            if not overspeed["truth_written"]:
+                                events_truth_file.write(
+                                    json.dumps(
+                                        driving_event_truth(message, "OVERSPEED"),
+                                        separators=(",", ":"),
+                                    )
+                                    + "\n"
+                                )
+                                overspeed["truth_written"] = True
+                        if overspeed["elapsed_seconds"] >= (
+                            2 * overspeed["ramp_seconds"]
+                            + overspeed["hold_seconds"]
+                        ):
+                            active_overspeeds.pop(device_id)
+                            interval_seconds = rng.uniform(
+                                driving_event_settings["interval_min"] * 60,
+                                driving_event_settings["interval_max"] * 60,
+                            )
+                            next_driving_event_due[device_id] = (
+                                time.monotonic() + interval_seconds
+                            )
+                    elif (
+                        dirty_type is None
+                        and fuel_drop is None
+                        and message["data"]["status"] == "DRIVING"
+                        and time.monotonic() >= next_driving_event_due[device_id]
+                    ):
+                        event_type = choose_driving_event(rng)
+                        if event_type == "OVERSPEED":
+                            active_overspeeds[device_id] = {
+                                "start_speed_kmh": message["data"]["speed_kmh"],
+                                "target_speed_kmh": rng.uniform(92.0, 110.0),
+                                "ramp_seconds": 12,
+                                "hold_seconds": rng.randint(4, 7),
+                                "elapsed_seconds": 0,
+                                "truth_written": False,
+                            }
+                        else:
+                            message = inject_event(message, event_type, rng)
+                            events_truth_file.write(
+                                json.dumps(
+                                    driving_event_truth(message, event_type),
+                                    separators=(",", ":"),
+                                )
+                                + "\n"
+                            )
+                            interval_seconds = rng.uniform(
+                                driving_event_settings["interval_min"] * 60,
+                                driving_event_settings["interval_max"] * 60,
+                            )
+                            next_driving_event_due[device_id] = (
+                                time.monotonic() + interval_seconds
+                            )
+
                     if dirty_type is not None:
                         message = apply_dirty_type(message, dirty_type)
                         truth_file.write(

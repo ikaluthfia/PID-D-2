@@ -193,26 +193,22 @@ def _upsert_mongo(collection: Any, documents: list[dict[str, Any]]) -> None:
         )
 
 
-def _write_dq_markdown(day: date, rows: list[dict[str, Any]]) -> None:
-    """Memperbarui laporan DQ yang dapat dibaca anggota kelompok."""
+def _write_dq_markdown(
+    summary_rows: list[dict[str, Any]],
+    daily_rows: list[dict[str, Any]],
+    report_dates: list[str],
+) -> None:
+    """Memperbarui ringkasan agregat DQ yang dapat dibaca anggota kelompok."""
+    from src.dags.report_helpers import render_dq_markdown
+
     path = Path(os.environ.get("AIRFLOW_DOCS_DIR", "/opt/airflow/docs"))
     path.mkdir(parents=True, exist_ok=True)
     report_path = path / "dq_report.md"
     temporary_path = path / "dq_report.md.tmp"
-    lines = [
-        "# Laporan data quality",
-        "",
-        f"Tanggal data (UTC): {day.isoformat()}",
-        "",
-        "| Jenis | Disisipkan | Tertangkap | Benar | Salah tangkap | Terlewat | % tertangkap |",
-        "|---|---:|---:|---:|---:|---:|---:|",
-    ]
-    lines.extend(
-        "| {jenis} | {disisipkan} | {tertangkap} | {benar} | {salah_tangkap} | "
-        "{terlewat} | {persen_tertangkap:.2f}% |".format(**row)
-        for row in rows
+    temporary_path.write_text(
+        render_dq_markdown(summary_rows, daily_rows, report_dates),
+        encoding="utf-8",
     )
-    temporary_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
     temporary_path.replace(report_path)
 
 
@@ -220,6 +216,7 @@ def data_quality(**context: Any) -> str:
     """Menandai dan membersihkan pesan, lalu menyimpan DQ report."""
     import pandas as pd
 
+    from src.dags.report_helpers import aggregate_dq_reports
     from src.etl.dq import clean, dq_report, flag_dirty, load_messages, to_dq_events
 
     start, end, day = _interval(context)
@@ -266,12 +263,41 @@ def data_quality(**context: Any) -> str:
                 }
             ],
         )
+        report_collection = database["dq_report"]
+        daily_reports = list(
+            report_collection.find(
+                {
+                    "report_date": {
+                        "$gte": BACKFILL_START.date().isoformat(),
+                        "$lt": BACKFILL_END.date().isoformat(),
+                    }
+                },
+                {"_id": 0, "report_date": 1, "rows": 1},
+            ).sort("report_date", 1)
+        )
+        summary_rows, daily_rows = aggregate_dq_reports(daily_reports)
+        report_dates = [str(item["report_date"]) for item in daily_reports]
+        _upsert_mongo(
+            report_collection,
+            [
+                {
+                    "_id": "summary:backfill",
+                    "report_kind": "backfill_summary",
+                    "period_start": BACKFILL_START.date().isoformat(),
+                    "period_end_exclusive": BACKFILL_END.date().isoformat(),
+                    "generated_at": datetime.now(timezone.utc),
+                    "report_dates": report_dates,
+                    "rows": summary_rows,
+                    "daily_rows": daily_rows,
+                }
+            ],
+        )
     finally:
         mongo.close()
 
     clean_path = _work_dir(day) / "clean_messages.pkl"
     clean_messages.to_pickle(clean_path)
-    _write_dq_markdown(day, report_rows)
+    _write_dq_markdown(summary_rows, daily_rows, report_dates)
     LOGGER.info(
         "Data quality tanggal %s: %d bersih, %d dibuang",
         day,
@@ -493,9 +519,12 @@ FACT_INSERTS = {
 
 def load(**context: Any) -> None:
     """Memuat dimensi dan mengganti fakta tanggal ini dalam satu transaksi."""
+    from collections import Counter
+
     import pandas as pd
 
     from src.dags.etl_helpers import FACT_TABLES, map_fact_rows
+    from src.dags.report_helpers import render_signature_markdown
 
     _, _, day = _interval(context)
     transformed_path = context["ti"].xcom_pull(task_ids="transform")
@@ -566,6 +595,141 @@ def load(**context: Any) -> None:
             for table, rows in fact_rows.items():
                 if rows:
                     connection.execute(text(FACT_INSERTS[table]), rows)
+
+        if day == BACKFILL_END.date() - timedelta(days=1):
+            truth_path = Path(
+                os.environ.get(
+                    "BACKFILL_TRUTH_PATH", "/data/runtime/backfill_truth_log.jsonl"
+                )
+            ).with_name("backfill_events_truth.jsonl")
+            if not truth_path.is_file():
+                raise FileNotFoundError(
+                    f"Event truth backfill tidak ditemukan: {truth_path}."
+                )
+
+            truth_counts: Counter[str] = Counter()
+            with truth_path.open(encoding="utf-8") as source:
+                for line in source:
+                    if not line.strip():
+                        continue
+                    event = json.loads(line)
+                    event_time = pd.Timestamp(event["timestamp"])
+                    if event_time.tzinfo is None:
+                        event_time = event_time.tz_localize("UTC")
+                    else:
+                        event_time = event_time.tz_convert("UTC")
+                    if BACKFILL_START <= event_time.to_pydatetime() < BACKFILL_END:
+                        truth_counts[str(event["event_type"])] += 1
+
+            period_start = datetime.combine(
+                BACKFILL_START.date(), datetime.min.time()
+            )
+            period_end = datetime.combine(BACKFILL_END.date(), datetime.min.time())
+            params = {"period_start": period_start, "period_end": period_end}
+            with warehouse_engine.connect() as connection:
+                alert_counts = connection.execute(
+                    text(
+                        """
+                        SELECT event_type, COUNT(*) AS event_count
+                        FROM fact_alert AS fact
+                        JOIN dim_event_type AS event
+                            ON event.event_type_key = fact.event_type_key
+                        WHERE fact.alert_time >= :period_start
+                          AND fact.alert_time < :period_end
+                        GROUP BY event_type
+                        """
+                    ),
+                    params,
+                ).mappings().all()
+                driving_counts = connection.execute(
+                    text(
+                        """
+                        SELECT event_type, COUNT(*) AS event_count
+                        FROM fact_driving_event AS fact
+                        JOIN dim_event_type AS event
+                            ON event.event_type_key = fact.event_type_key
+                        WHERE fact.event_time >= :period_start
+                          AND fact.event_time < :period_end
+                        GROUP BY event_type
+                        """
+                    ),
+                    params,
+                ).mappings().all()
+                score_rows = connection.execute(
+                    text(
+                        """
+                        SELECT driver.driver_id, driver.name,
+                               AVG(fact.driver_score) AS avg_score,
+                               COUNT(DISTINCT fact.`date`) AS days
+                        FROM fact_driver_daily AS fact
+                        JOIN dim_driver AS driver
+                            ON driver.driver_key = fact.driver_key
+                        WHERE fact.`date` >= :period_start
+                          AND fact.`date` < :period_end
+                        GROUP BY driver.driver_id, driver.name
+                        ORDER BY avg_score, driver.driver_id
+                        """
+                    ),
+                    params,
+                ).mappings().all()
+                truck_rows = connection.execute(
+                    text(
+                        """
+                        SELECT vehicle.vehicle_id,
+                               COUNT(*) AS trip_count,
+                               SUM(fact.distance_km) AS distance_km,
+                               SUM(fact.fuel_used_l) AS fuel_used_l,
+                               CASE
+                                   WHEN SUM(fact.fuel_used_l) > 0
+                                   THEN SUM(fact.distance_km) / SUM(fact.fuel_used_l)
+                                   ELSE NULL
+                               END AS km_per_l
+                        FROM fact_trip AS fact
+                        JOIN dim_vehicle AS vehicle
+                            ON vehicle.vehicle_key = fact.vehicle_key
+                        WHERE fact.start_time >= :period_start
+                          AND fact.start_time < :period_end
+                        GROUP BY vehicle.vehicle_id
+                        ORDER BY vehicle.vehicle_id
+                        """
+                    ),
+                    params,
+                ).mappings().all()
+
+            fact_counts: Counter[str] = Counter()
+            fact_counts.update(
+                {str(row["event_type"]): int(row["event_count"]) for row in alert_counts}
+            )
+            fact_counts.update(
+                {str(row["event_type"]): int(row["event_count"]) for row in driving_counts}
+            )
+            event_counts = {
+                event_type: {
+                    "truth": int(truth_counts[event_type]),
+                    "fact": int(fact_counts[event_type]),
+                }
+                for event_type in (
+                    "FUEL_DROP",
+                    "HARSH_BRAKING",
+                    "HARSH_ACCEL",
+                    "OVERSPEED",
+                )
+            }
+            signature = render_signature_markdown(
+                event_counts,
+                list(score_rows),
+                list(truck_rows),
+                (
+                    f"{BACKFILL_START.date().isoformat()} s.d. "
+                    f"{(BACKFILL_END - timedelta(days=1)).date().isoformat()}"
+                ),
+            )
+            docs_path = Path(os.environ.get("AIRFLOW_DOCS_DIR", "/opt/airflow/docs"))
+            docs_path.mkdir(parents=True, exist_ok=True)
+            report_path = docs_path / "signature_hasil.md"
+            temporary_path = docs_path / "signature_hasil.md.tmp"
+            temporary_path.write_text(signature, encoding="utf-8")
+            temporary_path.replace(report_path)
     finally:
         master_engine.dispose()
         warehouse_engine.dispose()

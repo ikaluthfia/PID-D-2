@@ -38,6 +38,8 @@ BACKFILL_START = datetime(2026, 11, 28, tzinfo=timezone.utc)
 BACKFILL_END = datetime(2026, 12, 5, tzinfo=timezone.utc)
 STEP_SECONDS = 60
 BATCH_SIZE = 1000
+LATE_DELAY_MIN_SECONDS = 181
+LATE_DELAY_MAX_SECONDS = 240
 DRIVING_EVENT_PERCENT = 100 * (40 + 30 + 40) / 20_000
 REFUEL_OFFSETS_MIN = (180, 540, 900, 1260)
 REFUEL_DURATION_MIN = 20
@@ -145,8 +147,21 @@ def generate_backfill_records(
     }
 
     reserved = set(fuel_windows) | set(event_targets) | set(harsh_targets)
+    excluded_late_targets: set[int] = set()
+    for index in range(total):
+        timestamp = start + timedelta(
+            seconds=(index // TRUCK_COUNT) * STEP_SECONDS
+        )
+        later_timestamp = timestamp + timedelta(seconds=LATE_DELAY_MAX_SECONDS)
+        if later_timestamp >= end or later_timestamp.date() != timestamp.date():
+            excluded_late_targets.add(index)
     dirty_targets = choose_dirty_targets(
-        total, config["dirty_percentages"], rng, reserved
+        total,
+        config["dirty_percentages"],
+        rng,
+        reserved,
+        excluded_late_targets=excluded_late_targets,
+        late_spacing_steps=3,
     )
 
     sequences = [0] * TRUCK_COUNT
@@ -198,7 +213,9 @@ def generate_backfill_records(
                     else "Koordinat latitude dibuat null."
                 )
             elif dirty_type == "LATE_MESSAGE":
-                delay_seconds = rng.randint(5, 90)
+                delay_seconds = rng.randint(
+                    LATE_DELAY_MIN_SECONDS, LATE_DELAY_MAX_SECONDS
+                )
                 dirty_detail = f"Pesan ditunda {delay_seconds} detik."
             elif dirty_type == "DUPLICATE":
                 dirty_detail = "Pesan yang sama dimasukkan dua kali."

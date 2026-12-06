@@ -344,6 +344,8 @@ def choose_dirty_targets(
     percentages: dict[str, float],
     rng: random.Random,
     reserved: set[int],
+    excluded_late_targets: set[int] | None = None,
+    late_spacing_steps: int = 0,
 ) -> dict[int, str]:
     """Memilih pesan dasar untuk setiap jenis sisipan data kotor."""
     targets: dict[int, str] = {}
@@ -356,10 +358,34 @@ def choose_dirty_targets(
             candidates = [
                 index for index in candidates if index < total - TRUCK_COUNT
             ]
+            if excluded_late_targets:
+                candidates = [
+                    index for index in candidates if index not in excluded_late_targets
+                ]
         count = rounded_count(total, float(percentages[dirty_type]))
         if count > len(candidates):
             raise ValueError(f"Tidak cukup pesan untuk menyisipkan {dirty_type}.")
-        selected = rng.sample(candidates, count)
+        if dirty_type == "LATE_MESSAGE" and late_spacing_steps:
+            rng.shuffle(candidates)
+            selected = []
+            selected_steps: set[tuple[int, int]] = set()
+            for index in candidates:
+                step, truck_index = divmod(index, TRUCK_COUNT)
+                too_close = any(
+                    (step + offset, truck_index) in selected_steps
+                    for offset in range(-late_spacing_steps, late_spacing_steps + 1)
+                )
+                if not too_close:
+                    selected.append(index)
+                    selected_steps.add((step, truck_index))
+                    if len(selected) == count:
+                        break
+            if len(selected) != count:
+                raise ValueError(
+                    "Tidak cukup pesan untuk menyisipkan LATE_MESSAGE dengan jarak aman."
+                )
+        else:
+            selected = rng.sample(candidates, count)
         selected_set = set(selected)
         for index in selected:
             targets[index] = dirty_type

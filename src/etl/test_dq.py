@@ -57,6 +57,41 @@ def test_load_messages_flattens_data_and_keeps_source_order(tmp_path: Path) -> N
     assert str(frame.loc[0, "timestamp"].tz) == "UTC"
 
 
+def test_load_and_flag_dirty_preserve_late_arrival_order(tmp_path: Path) -> None:
+    """Urutan sumber Mongo tetap dipakai untuk menandai pesan terlambat."""
+    path = tmp_path / "arrival_order.jsonl"
+    records = [
+        {
+            "device_id": "TRK-001",
+            "timestamp": "2026-11-20T00:03:00Z",
+            "seq": 4,
+            "ingested_at": "2026-11-20T00:03:01Z",
+            "data": {"lat": -6.9, "lon": 107.6},
+        },
+        {
+            "device_id": "TRK-001",
+            "timestamp": "2026-11-20T00:00:00Z",
+            "seq": 1,
+            "ingested_at": "2026-11-20T00:03:02Z",
+            "data": {"lat": -6.9, "lon": 107.6},
+        },
+    ]
+    path.write_text(
+        "".join(json.dumps(record) + "\n" for record in records),
+        encoding="utf-8",
+    )
+
+    messages = load_messages(path)
+    flagged = flag_dirty(messages)
+    clean_rows, dropped = clean(messages)
+
+    assert messages["seq"].tolist() == [4, 1]
+    assert flagged["is_late"].tolist() == [False, True]
+    assert clean_rows["seq"].tolist() == [4]
+    assert dropped["seq"].tolist() == [1]
+    assert dropped.iloc[0]["alasan"] == "LATE_MESSAGE"
+
+
 def test_flag_dirty_detects_null_coordinates() -> None:
     """NULL_COORD aktif untuk nilai null atau koordinat nol."""
     frame = make_frame(

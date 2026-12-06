@@ -177,9 +177,9 @@ KONTRAK.md, README.md, laporan.md, refleksi/
 
 | Orang | Nama | Cakupan |
 |---|---|---|
-| 1 | _(isi)_ | Streaming: bridge, Kafka, Spark |
-| 2 | _(isi)_ | Storage dan batch: MongoDB, MySQL, star schema, Airflow, ETL, data quality |
-| 3 | _(isi)_ | Simulator, backfill, Docker Compose, dashboard, README, video demo |
+| 1 | _Ika Luthfiamuda Aryanti_ | Streaming: bridge, Kafka, Spark |
+| 2 | _Siti Nur Azzahra Sabilla_ | Storage dan batch: MongoDB, MySQL, star schema, Airflow, ETL, data quality |
+| 3 | _Raden Amardyena Muhammad_ | Simulator, backfill, Docker Compose, dashboard, README, video demo |
 
 **Aturan kerja**
 - Setiap orang bekerja di foldernya sendiri dan commit dengan **akun GitHub sendiri** (riwayat commit dinilai per anggota).

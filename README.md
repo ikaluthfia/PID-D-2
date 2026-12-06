@@ -29,3 +29,15 @@ Port host dapat diganti melalui `AIRFLOW_PORT` pada `.env`. Nama pengguna dan
 sandi admin diambil dari `AIRFLOW_ADMIN_USERNAME` dan `AIRFLOW_ADMIN_PASSWORD`
 pada `.env`. DAG `fleet_etl` menangkap tujuh interval harian sejak 28 November
 2026.
+
+## Dashboard
+
+Jalankan dashboard dengan MongoDB dan MySQL yang sudah tersedia:
+
+```powershell
+docker compose up -d --build --wait dashboard
+```
+
+Buka `http://localhost:8050`. Port host dapat diubah melalui `DASHBOARD_PORT`
+pada `.env`. Dashboard membaca data mentah, agregat, alert, dan laporan DQ dari
+MongoDB serta skor dan fakta warehouse dari MySQL.

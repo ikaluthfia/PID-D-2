@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fleet Telematics</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+  </head>
+  <body>
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">FLEET TELEMATICS</p>
+        <h1>Dashboard Armada</h1>
+      </div>
+      <p id="refresh-status" class="refresh-status">Menunggu data...</p>
+    </header>
+
+    <main>
+      <section class="kpi-grid" aria-label="KPI armada">
+        <article class="card kpi-card">
+          <span>Truk aktif</span>
+          <strong id="active-trucks">—</strong>
+          <small>Kecepatan di atas 2 km/jam</small>
+        </article>
+        <article class="card kpi-card">
+          <span>Rata-rata kecepatan</span>
+          <strong><span id="avg-speed">—</span><small> km/jam</small></strong>
+          <small>Window satu menit terbaru</small>
+        </article>
+        <article class="card kpi-card alert-kpi">
+          <span>HARSH_BRAKING · 1 jam</span>
+          <strong id="count-harsh-braking">0</strong>
+        </article>
+        <article class="card kpi-card alert-kpi">
+          <span>HARSH_ACCEL · 1 jam</span>
+          <strong id="count-harsh-accel">0</strong>
+        </article>
+        <article class="card kpi-card alert-kpi">
+          <span>OVERSPEED · 1 jam</span>
+          <strong id="count-overspeed">0</strong>
+        </article>
+        <article class="card kpi-card critical-kpi">
+          <span>FUEL_DROP · 1 jam</span>
+          <strong id="count-fuel-drop">0</strong>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="card map-card">
+          <div class="section-heading">
+            <div>
+              <h2>Posisi terakhir</h2>
+              <p>Hijau berjalan · abu-abu berhenti · merah ada alert</p>
+            </div>
+          </div>
+          <div id="map" role="application" aria-label="Peta posisi truk"></div>
+        </article>
+
+        <article class="card">
+          <div class="section-heading">
+            <div>
+              <h2>Alert terbaru</h2>
+              <p>10 alert terakhir dari data</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Waktu UTC</th><th>Truk</th><th>Jenis</th><th>Severity</th></tr>
+              </thead>
+              <tbody id="alerts-table"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="card">
+          <div class="section-heading">
+            <div>
+              <h2>Skor pengemudi harian</h2>
+              <p id="scores-date">Tanggal terbaru: —</p>
+            </div>
+          </div>
+          <div class="score-grid">
+            <div>
+              <h3>5 terendah</h3>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>Pengemudi</th><th>Skor</th></tr></thead>
+                  <tbody id="scores-low"></tbody>
+                </table>
+              </div>
+            </div>
+            <div>
+              <h3>5 tertinggi</h3>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>Pengemudi</th><th>Skor</th></tr></thead>
+                  <tbody id="scores-high"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="section-heading">
+            <div>
+              <h2>Data quality</h2>
+              <p>Ringkasan dari laporan DQ backfill</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Jenis</th><th>Disisipkan</th><th>Tertangkap</th><th>Benar</th><th>%</th></tr>
+              </thead>
+              <tbody id="dq-table"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+  </body>
+</html>
